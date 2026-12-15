@@ -1,0 +1,1772 @@
+[2026-12-14T13:17:58] restored accumulated totals for 496 players
+[2026-12-14T13:17:58] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T13:18:00] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T13:18:05] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T13:18:13] source offline: nba-cdn
+[2026-12-14T13:18:13] source online: espn
+[2026-12-14T13:18:33] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T13:18:33] roster expansion: 40 players without tracked games
+[2026-12-14T13:18:33] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T13:18:33] z sanity: mean=0.132 sd=4.004
+[2026-12-14T13:18:33] mode=update source=espn finals_detected=0 new_game_lines=0 players=496+40 verify=PASS
+[2026-12-14T13:18:34] published 536 players (496 ranked, 40 roster-only) -> data.json (snapshot data-20261214-1318.json)
+[2026-12-14T13:27:58] restored accumulated totals for 496 players
+[2026-12-14T13:27:58] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T13:28:00] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T13:28:05] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T13:28:13] source offline: nba-cdn
+[2026-12-14T13:28:13] source online: espn
+[2026-12-14T13:28:19] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T13:28:19] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T13:28:19] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T13:28:19] z sanity: mean=0.143 sd=4.162
+[2026-12-14T13:28:19] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T13:28:19] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T14:13:20] restored accumulated totals for 496 players
+[2026-12-14T14:13:20] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T14:13:22] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T14:13:27] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T14:13:35] source offline: nba-cdn
+[2026-12-14T14:13:35] source online: espn
+[2026-12-14T14:13:41] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T14:13:41] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T14:13:41] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T14:13:41] z sanity: mean=0.143 sd=4.162
+[2026-12-14T14:13:41] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T14:13:41] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T14:23:41] restored accumulated totals for 496 players
+[2026-12-14T14:23:41] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T14:23:43] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T14:23:48] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T14:23:56] source offline: nba-cdn
+[2026-12-14T14:23:56] source online: espn
+[2026-12-14T14:24:02] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T14:24:02] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T14:24:02] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T14:24:02] z sanity: mean=0.143 sd=4.162
+[2026-12-14T14:24:02] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T14:24:02] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T16:18:16] restored accumulated totals for 496 players
+[2026-12-14T16:18:16] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T16:18:19] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T16:18:23] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T16:18:31] source offline: nba-cdn
+[2026-12-14T16:18:31] source online: espn
+[2026-12-14T16:18:37] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T16:18:37] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T16:18:37] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T16:18:37] z sanity: mean=0.143 sd=4.162
+[2026-12-14T16:18:37] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T16:18:37] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T16:28:37] restored accumulated totals for 496 players
+[2026-12-14T16:28:38] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T16:28:40] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T16:28:44] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T16:28:52] source offline: nba-cdn
+[2026-12-14T16:28:52] source online: espn
+[2026-12-14T16:28:58] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T16:28:58] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T16:28:58] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T16:28:58] z sanity: mean=0.143 sd=4.162
+[2026-12-14T16:28:58] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T16:28:58] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T16:38:58] restored accumulated totals for 496 players
+[2026-12-14T16:38:59] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T16:39:01] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T16:39:05] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T16:39:13] source offline: nba-cdn
+[2026-12-14T16:39:13] source online: espn
+[2026-12-14T16:39:19] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T16:39:19] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T16:39:19] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T16:39:19] z sanity: mean=0.143 sd=4.162
+[2026-12-14T16:39:19] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T16:39:19] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T16:49:19] restored accumulated totals for 496 players
+[2026-12-14T16:49:20] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T16:49:22] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T16:49:26] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T16:49:34] source offline: nba-cdn
+[2026-12-14T16:49:35] source online: espn
+[2026-12-14T16:49:40] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T16:49:40] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T16:49:40] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T16:49:40] z sanity: mean=0.143 sd=4.162
+[2026-12-14T16:49:40] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T16:49:40] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T16:59:41] restored accumulated totals for 496 players
+[2026-12-14T16:59:41] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T16:59:43] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T16:59:47] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T16:59:55] source offline: nba-cdn
+[2026-12-14T16:59:55] source online: espn
+[2026-12-14T17:00:01] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T17:00:01] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T17:00:01] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T17:00:01] z sanity: mean=0.143 sd=4.162
+[2026-12-14T17:00:01] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T17:00:01] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T17:11:18] restored accumulated totals for 496 players
+[2026-12-14T17:11:19] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T17:11:21] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T17:11:25] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T17:11:33] source offline: nba-cdn
+[2026-12-14T17:11:33] source online: espn
+[2026-12-14T17:11:39] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T17:11:39] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T17:11:39] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T17:11:39] z sanity: mean=0.143 sd=4.162
+[2026-12-14T17:11:39] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T17:11:39] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T17:46:56] restored accumulated totals for 496 players
+[2026-12-14T17:46:56] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T17:46:59] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T17:47:04] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T17:47:12] source offline: nba-cdn
+[2026-12-14T17:47:12] source online: espn
+[2026-12-14T17:47:18] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T17:47:18] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T17:47:18] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T17:47:18] z sanity: mean=0.143 sd=4.162
+[2026-12-14T17:47:18] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T17:47:18] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T17:57:18] restored accumulated totals for 496 players
+[2026-12-14T17:57:18] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T17:57:20] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T17:57:25] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T17:57:33] source offline: nba-cdn
+[2026-12-14T17:57:33] source online: espn
+[2026-12-14T17:57:39] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T17:57:39] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T17:57:39] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T17:57:39] z sanity: mean=0.143 sd=4.162
+[2026-12-14T17:57:39] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T17:57:39] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T18:07:41] restored accumulated totals for 496 players
+[2026-12-14T18:07:42] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T18:07:44] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T18:07:48] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T18:07:56] source offline: nba-cdn
+[2026-12-14T18:07:56] source online: espn
+[2026-12-14T18:08:01] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T18:08:01] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T18:08:01] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T18:08:01] z sanity: mean=0.143 sd=4.162
+[2026-12-14T18:08:01] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T18:08:01] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T18:18:02] restored accumulated totals for 496 players
+[2026-12-14T18:18:02] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T18:18:04] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T18:18:08] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T18:18:16] source offline: nba-cdn
+[2026-12-14T18:18:16] source online: espn
+[2026-12-14T18:18:22] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T18:18:22] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T18:18:22] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T18:18:22] z sanity: mean=0.143 sd=4.162
+[2026-12-14T18:18:22] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T18:18:22] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T18:28:22] restored accumulated totals for 496 players
+[2026-12-14T18:28:23] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T18:28:25] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T18:28:30] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T18:28:38] source offline: nba-cdn
+[2026-12-14T18:28:38] source online: espn
+[2026-12-14T18:28:43] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T18:28:43] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T18:28:43] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T18:28:43] z sanity: mean=0.143 sd=4.162
+[2026-12-14T18:28:43] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T18:28:43] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T18:38:44] restored accumulated totals for 496 players
+[2026-12-14T18:38:44] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T18:38:46] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T18:38:50] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T18:38:58] source offline: nba-cdn
+[2026-12-14T18:38:59] source online: espn
+[2026-12-14T18:39:04] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T18:39:04] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T18:39:04] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T18:39:04] z sanity: mean=0.143 sd=4.162
+[2026-12-14T18:39:04] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T18:39:04] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T18:49:05] restored accumulated totals for 496 players
+[2026-12-14T18:49:05] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T18:49:07] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T18:49:11] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T18:49:19] source offline: nba-cdn
+[2026-12-14T18:49:20] source online: espn
+[2026-12-14T18:49:25] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T18:49:25] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T18:49:25] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T18:49:25] z sanity: mean=0.143 sd=4.162
+[2026-12-14T18:49:25] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T18:49:25] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T18:59:26] restored accumulated totals for 496 players
+[2026-12-14T18:59:28] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T18:59:31] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T18:59:36] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T18:59:44] source offline: nba-cdn
+[2026-12-14T18:59:45] source online: espn
+[2026-12-14T18:59:56] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T18:59:56] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T18:59:56] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T18:59:56] z sanity: mean=0.143 sd=4.162
+[2026-12-14T18:59:56] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T18:59:56] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T19:09:58] restored accumulated totals for 496 players
+[2026-12-14T19:09:58] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T19:10:00] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T19:10:04] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T19:10:12] source offline: nba-cdn
+[2026-12-14T19:10:14] source online: espn
+[2026-12-14T19:10:19] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T19:10:19] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T19:10:19] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T19:10:19] z sanity: mean=0.143 sd=4.162
+[2026-12-14T19:10:19] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T19:10:19] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T19:20:21] restored accumulated totals for 496 players
+[2026-12-14T19:20:22] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T19:20:24] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T19:20:28] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T19:20:36] source offline: nba-cdn
+[2026-12-14T19:20:36] source online: espn
+[2026-12-14T19:20:42] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T19:20:42] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T19:20:42] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T19:20:42] z sanity: mean=0.143 sd=4.162
+[2026-12-14T19:20:42] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T19:20:42] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T19:30:44] restored accumulated totals for 496 players
+[2026-12-14T19:30:44] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T19:30:46] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T19:30:51] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T19:30:59] source offline: nba-cdn
+[2026-12-14T19:30:59] source online: espn
+[2026-12-14T19:31:04] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T19:31:04] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T19:31:04] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T19:31:04] z sanity: mean=0.143 sd=4.162
+[2026-12-14T19:31:04] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T19:31:04] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T19:41:06] restored accumulated totals for 496 players
+[2026-12-14T19:41:07] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T19:41:09] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T19:41:13] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T19:41:21] source offline: nba-cdn
+[2026-12-14T19:41:22] source online: espn
+[2026-12-14T19:41:27] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T19:41:28] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T19:41:28] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T19:41:28] z sanity: mean=0.143 sd=4.162
+[2026-12-14T19:41:28] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T19:41:28] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T19:51:30] restored accumulated totals for 496 players
+[2026-12-14T19:51:30] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T19:51:32] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T19:51:36] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T19:51:44] source offline: nba-cdn
+[2026-12-14T19:51:45] source online: espn
+[2026-12-14T19:51:49] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T19:51:50] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T19:51:50] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T19:51:50] z sanity: mean=0.143 sd=4.162
+[2026-12-14T19:51:50] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T19:51:50] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T20:01:51] restored accumulated totals for 496 players
+[2026-12-14T20:01:52] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T20:01:54] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T20:01:58] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T20:02:06] source offline: nba-cdn
+[2026-12-14T20:02:07] source online: espn
+[2026-12-14T20:02:12] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T20:02:12] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T20:02:12] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T20:02:12] z sanity: mean=0.143 sd=4.162
+[2026-12-14T20:02:12] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T20:02:12] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T20:12:14] restored accumulated totals for 496 players
+[2026-12-14T20:12:14] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T20:12:16] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T20:12:20] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T20:12:28] source offline: nba-cdn
+[2026-12-14T20:12:29] source online: espn
+[2026-12-14T20:12:34] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T20:12:34] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T20:12:34] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T20:12:34] z sanity: mean=0.143 sd=4.162
+[2026-12-14T20:12:34] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T20:12:34] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T20:22:36] restored accumulated totals for 496 players
+[2026-12-14T20:22:36] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T20:22:38] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T20:22:42] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T20:22:50] source offline: nba-cdn
+[2026-12-14T20:22:51] source online: espn
+[2026-12-14T20:22:56] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T20:22:56] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T20:22:56] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T20:22:56] z sanity: mean=0.143 sd=4.162
+[2026-12-14T20:22:56] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T20:22:56] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T20:32:57] restored accumulated totals for 496 players
+[2026-12-14T20:32:57] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T20:33:00] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T20:33:04] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T20:33:12] source offline: nba-cdn
+[2026-12-14T20:33:13] source online: espn
+[2026-12-14T20:33:22] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T20:33:23] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T20:33:23] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T20:33:23] z sanity: mean=0.143 sd=4.162
+[2026-12-14T20:33:23] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T20:33:23] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T20:43:25] restored accumulated totals for 496 players
+[2026-12-14T20:43:26] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T20:43:28] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T20:43:32] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T20:43:40] source offline: nba-cdn
+[2026-12-14T20:43:40] source online: espn
+[2026-12-14T20:43:45] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T20:43:45] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T20:43:45] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T20:43:45] z sanity: mean=0.143 sd=4.162
+[2026-12-14T20:43:45] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T20:43:45] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T20:53:46] restored accumulated totals for 496 players
+[2026-12-14T20:53:46] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T20:53:48] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T20:53:52] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T20:54:00] source offline: nba-cdn
+[2026-12-14T20:54:00] source online: espn
+[2026-12-14T20:54:05] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T20:54:06] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T20:54:06] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T20:54:06] z sanity: mean=0.143 sd=4.162
+[2026-12-14T20:54:06] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T20:54:06] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T21:04:06] restored accumulated totals for 496 players
+[2026-12-14T21:04:06] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T21:04:09] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T21:04:13] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T21:04:21] source offline: nba-cdn
+[2026-12-14T21:04:21] source online: espn
+[2026-12-14T21:04:26] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T21:04:26] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T21:04:26] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T21:04:26] z sanity: mean=0.143 sd=4.162
+[2026-12-14T21:04:26] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T21:04:26] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T21:14:27] restored accumulated totals for 496 players
+[2026-12-14T21:14:27] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T21:14:29] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T21:14:33] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T21:14:41] source offline: nba-cdn
+[2026-12-14T21:14:41] source online: espn
+[2026-12-14T21:14:46] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T21:14:46] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T21:14:46] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T21:14:46] z sanity: mean=0.143 sd=4.162
+[2026-12-14T21:14:46] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T21:14:46] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T21:24:47] restored accumulated totals for 496 players
+[2026-12-14T21:24:47] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T21:24:49] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T21:24:53] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T21:25:02] source offline: nba-cdn
+[2026-12-14T21:25:02] source online: espn
+[2026-12-14T21:25:07] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T21:25:07] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T21:25:07] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T21:25:07] z sanity: mean=0.143 sd=4.162
+[2026-12-14T21:25:07] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T21:25:07] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T21:35:08] restored accumulated totals for 496 players
+[2026-12-14T21:35:09] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T21:35:11] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T21:35:15] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T21:35:23] source offline: nba-cdn
+[2026-12-14T21:35:23] source online: espn
+[2026-12-14T21:35:28] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T21:35:28] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T21:35:28] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T21:35:28] z sanity: mean=0.143 sd=4.162
+[2026-12-14T21:35:28] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T21:35:28] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T21:45:29] restored accumulated totals for 496 players
+[2026-12-14T21:45:29] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T21:45:31] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T21:45:35] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T21:45:43] source offline: nba-cdn
+[2026-12-14T21:45:43] source online: espn
+[2026-12-14T21:45:49] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T21:45:49] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T21:45:49] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T21:45:49] z sanity: mean=0.143 sd=4.162
+[2026-12-14T21:45:49] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T21:45:49] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T21:55:49] restored accumulated totals for 496 players
+[2026-12-14T21:55:49] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T21:55:51] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T21:55:56] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T21:56:04] source offline: nba-cdn
+[2026-12-14T21:56:04] source online: espn
+[2026-12-14T21:56:10] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T21:56:10] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T21:56:10] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T21:56:10] z sanity: mean=0.143 sd=4.162
+[2026-12-14T21:56:10] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T21:56:10] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T22:04:22] restored accumulated totals for 496 players
+[2026-12-14T22:04:22] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T22:04:24] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T22:04:28] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T22:04:36] source offline: nba-cdn
+[2026-12-14T22:04:37] source online: espn
+[2026-12-14T22:04:57] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T22:04:57] roster expansion: 40 players without tracked games
+[2026-12-14T22:04:57] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T22:04:57] z sanity: mean=0.132 sd=4.004
+[2026-12-14T22:04:57] mode=update source=espn finals_detected=0 new_game_lines=0 players=496+40 verify=PASS
+[2026-12-14T22:04:57] published 536 players (496 ranked, 40 roster-only) -> data.json (snapshot data-20261214-2204.json)
+[2026-12-14T22:06:10] restored accumulated totals for 496 players
+[2026-12-14T22:06:10] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T22:06:12] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T22:06:17] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T22:06:25] source offline: nba-cdn
+[2026-12-14T22:06:25] source online: espn
+[2026-12-14T22:06:30] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T22:06:30] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T22:06:30] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T22:06:30] z sanity: mean=0.143 sd=4.162
+[2026-12-14T22:06:30] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T22:06:30] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T22:16:30] restored accumulated totals for 496 players
+[2026-12-14T22:16:31] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T22:16:33] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T22:16:37] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T22:16:45] source offline: nba-cdn
+[2026-12-14T22:16:45] source online: espn
+[2026-12-14T22:16:50] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T22:16:50] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T22:16:50] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T22:16:50] z sanity: mean=0.143 sd=4.162
+[2026-12-14T22:16:50] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T22:16:50] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T22:26:51] restored accumulated totals for 496 players
+[2026-12-14T22:26:51] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T22:26:53] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T22:26:57] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T22:27:05] source offline: nba-cdn
+[2026-12-14T22:27:06] source online: espn
+[2026-12-14T22:27:12] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T22:27:12] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T22:27:12] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T22:27:12] z sanity: mean=0.143 sd=4.162
+[2026-12-14T22:27:12] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T22:27:12] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T22:37:13] restored accumulated totals for 496 players
+[2026-12-14T22:37:13] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T22:37:15] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T22:37:19] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T22:37:27] source offline: nba-cdn
+[2026-12-14T22:37:27] source online: espn
+[2026-12-14T22:37:33] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T22:37:33] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T22:37:33] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T22:37:33] z sanity: mean=0.143 sd=4.162
+[2026-12-14T22:37:33] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T22:37:33] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T22:47:33] restored accumulated totals for 496 players
+[2026-12-14T22:47:33] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T22:47:35] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T22:47:39] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T22:47:48] source offline: nba-cdn
+[2026-12-14T22:47:48] source online: espn
+[2026-12-14T22:47:53] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T22:47:53] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T22:47:53] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T22:47:53] z sanity: mean=0.143 sd=4.162
+[2026-12-14T22:47:53] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T22:47:53] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T22:57:53] restored accumulated totals for 496 players
+[2026-12-14T22:57:54] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T22:57:56] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T22:58:00] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T22:58:08] source offline: nba-cdn
+[2026-12-14T22:58:08] source online: espn
+[2026-12-14T22:58:13] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T22:58:13] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T22:58:13] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T22:58:13] z sanity: mean=0.143 sd=4.162
+[2026-12-14T22:58:13] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T22:58:13] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T23:08:14] restored accumulated totals for 496 players
+[2026-12-14T23:08:14] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T23:08:16] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T23:08:20] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T23:08:28] source offline: nba-cdn
+[2026-12-14T23:08:28] source online: espn
+[2026-12-14T23:08:33] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T23:08:33] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T23:08:33] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T23:08:33] z sanity: mean=0.143 sd=4.162
+[2026-12-14T23:08:33] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T23:08:33] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T23:18:34] restored accumulated totals for 496 players
+[2026-12-14T23:18:34] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T23:18:36] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T23:18:40] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T23:18:48] source offline: nba-cdn
+[2026-12-14T23:18:48] source online: espn
+[2026-12-14T23:18:54] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T23:18:54] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T23:18:54] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T23:18:54] z sanity: mean=0.143 sd=4.162
+[2026-12-14T23:18:54] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T23:18:54] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T23:28:54] restored accumulated totals for 496 players
+[2026-12-14T23:28:59] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T23:29:03] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T23:29:10] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T23:29:18] source offline: nba-cdn
+[2026-12-14T23:29:25] source online: espn
+[2026-12-14T23:29:45] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T23:29:45] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T23:29:45] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T23:29:45] z sanity: mean=0.143 sd=4.162
+[2026-12-14T23:29:45] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T23:29:45] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T23:39:45] restored accumulated totals for 496 players
+[2026-12-14T23:39:49] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T23:39:55] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T23:40:01] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T23:40:09] source offline: nba-cdn
+[2026-12-14T23:40:11] source online: espn
+[2026-12-14T23:40:26] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T23:40:26] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T23:40:26] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T23:40:26] z sanity: mean=0.143 sd=4.162
+[2026-12-14T23:40:26] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T23:40:26] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-14T23:50:27] restored accumulated totals for 496 players
+[2026-12-14T23:50:32] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-14T23:50:37] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-14T23:50:44] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-14T23:50:52] source offline: nba-cdn
+[2026-12-14T23:50:56] source online: espn
+[2026-12-14T23:51:15] skipped 11 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-14T23:51:15] game log: 388 players with recent entries (0 lines stored)
+[2026-12-14T23:51:15] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-14T23:51:15] z sanity: mean=0.143 sd=4.162
+[2026-12-14T23:51:15] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-14T23:51:15] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T00:01:19] restored accumulated totals for 496 players
+[2026-12-15T00:01:22] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T00:01:27] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T00:01:32] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T00:01:40] source offline: nba-cdn
+[2026-12-15T00:01:41] source online: espn
+[2026-12-15T00:01:54] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T00:01:54] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T00:01:54] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T00:01:54] z sanity: mean=0.143 sd=4.162
+[2026-12-15T00:01:54] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T00:01:54] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T00:11:55] restored accumulated totals for 496 players
+[2026-12-15T00:11:55] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T00:11:57] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T00:12:02] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T00:12:10] source offline: nba-cdn
+[2026-12-15T00:12:10] source online: espn
+[2026-12-15T00:12:15] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T00:12:15] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T00:12:15] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T00:12:15] z sanity: mean=0.143 sd=4.162
+[2026-12-15T00:12:15] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T00:12:15] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T00:22:15] restored accumulated totals for 496 players
+[2026-12-15T00:22:15] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T00:22:17] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T00:22:21] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T00:22:30] source offline: nba-cdn
+[2026-12-15T00:22:30] source online: espn
+[2026-12-15T00:22:35] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T00:22:35] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T00:22:35] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T00:22:35] z sanity: mean=0.143 sd=4.162
+[2026-12-15T00:22:35] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T00:22:35] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T00:32:36] restored accumulated totals for 496 players
+[2026-12-15T00:32:36] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T00:32:38] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T00:32:42] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T00:32:50] source offline: nba-cdn
+[2026-12-15T00:32:50] source online: espn
+[2026-12-15T00:32:55] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T00:32:55] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T00:32:55] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T00:32:55] z sanity: mean=0.143 sd=4.162
+[2026-12-15T00:32:55] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T00:32:55] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T00:42:56] restored accumulated totals for 496 players
+[2026-12-15T00:42:56] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T00:42:58] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T00:43:02] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T00:43:10] source offline: nba-cdn
+[2026-12-15T00:43:10] source online: espn
+[2026-12-15T00:43:15] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T00:43:15] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T00:43:15] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T00:43:15] z sanity: mean=0.143 sd=4.162
+[2026-12-15T00:43:15] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T00:43:15] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T00:53:16] restored accumulated totals for 496 players
+[2026-12-15T00:53:16] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T00:53:18] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T00:53:22] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T00:53:30] source offline: nba-cdn
+[2026-12-15T00:53:31] source online: espn
+[2026-12-15T00:53:35] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T00:53:35] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T00:53:35] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T00:53:35] z sanity: mean=0.143 sd=4.162
+[2026-12-15T00:53:35] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T00:53:35] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T01:03:36] restored accumulated totals for 496 players
+[2026-12-15T01:03:36] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T01:03:38] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T01:03:42] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T01:03:50] source offline: nba-cdn
+[2026-12-15T01:03:50] source online: espn
+[2026-12-15T01:03:55] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T01:03:55] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T01:03:55] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T01:03:55] z sanity: mean=0.143 sd=4.162
+[2026-12-15T01:03:55] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T01:03:55] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T01:13:56] restored accumulated totals for 496 players
+[2026-12-15T01:13:56] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T01:13:58] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T01:14:02] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T01:14:10] source offline: nba-cdn
+[2026-12-15T01:14:10] source online: espn
+[2026-12-15T01:14:15] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T01:14:15] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T01:14:15] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T01:14:15] z sanity: mean=0.143 sd=4.162
+[2026-12-15T01:14:15] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T01:14:15] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T01:24:16] restored accumulated totals for 496 players
+[2026-12-15T01:24:16] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T01:24:18] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T01:24:22] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T01:24:30] source offline: nba-cdn
+[2026-12-15T01:24:31] source online: espn
+[2026-12-15T01:24:36] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T01:24:36] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T01:24:36] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T01:24:36] z sanity: mean=0.143 sd=4.162
+[2026-12-15T01:24:36] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T01:24:36] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T01:34:37] restored accumulated totals for 496 players
+[2026-12-15T01:34:37] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T01:34:39] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T01:34:43] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T01:34:51] source offline: nba-cdn
+[2026-12-15T01:34:52] source online: espn
+[2026-12-15T01:34:56] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T01:34:56] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T01:34:56] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T01:34:56] z sanity: mean=0.143 sd=4.162
+[2026-12-15T01:34:56] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T01:34:56] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T01:44:57] restored accumulated totals for 496 players
+[2026-12-15T01:44:57] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T01:44:59] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T01:45:03] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T01:45:11] source offline: nba-cdn
+[2026-12-15T01:45:11] source online: espn
+[2026-12-15T01:45:16] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T01:45:16] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T01:45:16] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T01:45:16] z sanity: mean=0.143 sd=4.162
+[2026-12-15T01:45:16] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T01:45:16] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T01:55:17] restored accumulated totals for 496 players
+[2026-12-15T01:55:17] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T01:55:19] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T01:55:23] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T01:55:31] source offline: nba-cdn
+[2026-12-15T01:55:32] source online: espn
+[2026-12-15T01:55:37] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T01:55:37] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T01:55:37] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T01:55:37] z sanity: mean=0.143 sd=4.162
+[2026-12-15T01:55:37] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T01:55:37] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T02:05:37] restored accumulated totals for 496 players
+[2026-12-15T02:05:38] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T02:05:40] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T02:05:44] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T02:05:52] source offline: nba-cdn
+[2026-12-15T02:05:52] source online: espn
+[2026-12-15T02:05:57] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T02:05:57] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T02:05:57] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T02:05:57] z sanity: mean=0.143 sd=4.162
+[2026-12-15T02:05:57] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T02:05:57] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T02:15:58] restored accumulated totals for 496 players
+[2026-12-15T02:15:58] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T02:16:00] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T02:16:04] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T02:16:12] source offline: nba-cdn
+[2026-12-15T02:16:13] source online: espn
+[2026-12-15T02:16:17] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T02:16:17] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T02:16:17] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T02:16:17] z sanity: mean=0.143 sd=4.162
+[2026-12-15T02:16:17] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T02:16:17] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T02:26:18] restored accumulated totals for 496 players
+[2026-12-15T02:26:18] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T02:26:20] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T02:26:24] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T02:26:32] source offline: nba-cdn
+[2026-12-15T02:26:33] source online: espn
+[2026-12-15T02:26:38] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T02:26:38] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T02:26:38] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T02:26:38] z sanity: mean=0.143 sd=4.162
+[2026-12-15T02:26:38] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T02:26:38] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T02:36:38] restored accumulated totals for 496 players
+[2026-12-15T02:36:38] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T02:36:40] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T02:36:45] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T02:36:53] source offline: nba-cdn
+[2026-12-15T02:36:54] source online: espn
+[2026-12-15T02:36:59] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T02:36:59] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T02:36:59] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T02:36:59] z sanity: mean=0.143 sd=4.162
+[2026-12-15T02:36:59] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T02:36:59] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T02:46:59] restored accumulated totals for 496 players
+[2026-12-15T02:46:59] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T02:47:01] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T02:47:05] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T02:47:13] source offline: nba-cdn
+[2026-12-15T02:47:14] source online: espn
+[2026-12-15T02:47:18] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T02:47:18] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T02:47:18] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T02:47:18] z sanity: mean=0.143 sd=4.162
+[2026-12-15T02:47:18] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T02:47:18] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T02:57:19] restored accumulated totals for 496 players
+[2026-12-15T02:57:19] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T02:57:21] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T02:57:25] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T02:57:33] source offline: nba-cdn
+[2026-12-15T02:57:34] source online: espn
+[2026-12-15T02:57:38] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T02:57:38] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T02:57:38] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T02:57:38] z sanity: mean=0.143 sd=4.162
+[2026-12-15T02:57:38] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T02:57:38] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T03:07:39] restored accumulated totals for 496 players
+[2026-12-15T03:07:39] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T03:07:41] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T03:07:45] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T03:07:53] source offline: nba-cdn
+[2026-12-15T03:07:53] source online: espn
+[2026-12-15T03:07:58] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T03:07:58] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T03:07:58] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T03:07:58] z sanity: mean=0.143 sd=4.162
+[2026-12-15T03:07:58] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T03:07:58] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T03:17:58] restored accumulated totals for 496 players
+[2026-12-15T03:17:58] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T03:18:01] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T03:18:05] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T03:18:13] source offline: nba-cdn
+[2026-12-15T03:18:13] source online: espn
+[2026-12-15T03:18:18] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T03:18:18] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T03:18:18] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T03:18:18] z sanity: mean=0.143 sd=4.162
+[2026-12-15T03:18:18] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T03:18:18] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T03:28:18] restored accumulated totals for 496 players
+[2026-12-15T03:28:18] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T03:28:20] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T03:28:25] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T03:28:33] source offline: nba-cdn
+[2026-12-15T03:28:33] source online: espn
+[2026-12-15T03:28:38] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T03:28:38] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T03:28:38] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T03:28:38] z sanity: mean=0.143 sd=4.162
+[2026-12-15T03:28:38] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T03:28:38] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T03:38:38] restored accumulated totals for 496 players
+[2026-12-15T03:38:38] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T03:38:41] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T03:38:45] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T03:38:53] source offline: nba-cdn
+[2026-12-15T03:38:53] source online: espn
+[2026-12-15T03:38:58] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T03:38:58] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T03:38:58] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T03:38:58] z sanity: mean=0.143 sd=4.162
+[2026-12-15T03:38:58] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T03:38:58] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T03:48:58] restored accumulated totals for 496 players
+[2026-12-15T03:48:59] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T03:49:01] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T03:49:05] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T03:49:13] source offline: nba-cdn
+[2026-12-15T03:49:13] source online: espn
+[2026-12-15T03:49:18] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T03:49:18] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T03:49:18] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T03:49:18] z sanity: mean=0.143 sd=4.162
+[2026-12-15T03:49:18] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T03:49:18] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T03:59:18] restored accumulated totals for 496 players
+[2026-12-15T03:59:19] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T03:59:21] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T03:59:25] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T03:59:33] source offline: nba-cdn
+[2026-12-15T03:59:33] source online: espn
+[2026-12-15T03:59:40] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T03:59:40] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T03:59:40] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T03:59:40] z sanity: mean=0.143 sd=4.162
+[2026-12-15T03:59:40] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T03:59:40] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T04:04:58] restored accumulated totals for 496 players
+[2026-12-15T04:04:58] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T04:05:00] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T04:05:04] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T04:05:12] source offline: nba-cdn
+[2026-12-15T04:05:13] source online: espn
+[2026-12-15T04:05:33] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T04:05:33] roster expansion: 40 players without tracked games
+[2026-12-15T04:05:33] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T04:05:33] z sanity: mean=0.132 sd=4.004
+[2026-12-15T04:05:33] mode=update source=espn finals_detected=0 new_game_lines=0 players=496+40 verify=PASS
+[2026-12-15T04:05:34] published 536 players (496 ranked, 40 roster-only) -> data.json (snapshot data-20261215-0405.json)
+[2026-12-15T04:09:40] restored accumulated totals for 496 players
+[2026-12-15T04:09:40] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T04:09:42] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T04:09:46] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T04:09:54] source offline: nba-cdn
+[2026-12-15T04:09:55] source online: espn
+[2026-12-15T04:10:00] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T04:10:00] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T04:10:00] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T04:10:00] z sanity: mean=0.143 sd=4.162
+[2026-12-15T04:10:00] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T04:10:00] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T04:20:01] restored accumulated totals for 496 players
+[2026-12-15T04:20:01] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T04:20:03] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T04:20:08] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T04:20:16] source offline: nba-cdn
+[2026-12-15T04:20:16] source online: espn
+[2026-12-15T04:20:23] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T04:20:23] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T04:20:23] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T04:20:23] z sanity: mean=0.143 sd=4.162
+[2026-12-15T04:20:23] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T04:20:23] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T04:30:23] restored accumulated totals for 496 players
+[2026-12-15T04:30:23] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T04:30:26] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T04:30:30] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T04:30:38] source offline: nba-cdn
+[2026-12-15T04:30:38] source online: espn
+[2026-12-15T04:30:43] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T04:30:43] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T04:30:43] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T04:30:43] z sanity: mean=0.143 sd=4.162
+[2026-12-15T04:30:43] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T04:30:43] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T04:40:43] restored accumulated totals for 496 players
+[2026-12-15T04:40:43] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T04:40:45] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T04:40:49] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T04:40:58] source offline: nba-cdn
+[2026-12-15T04:40:58] source online: espn
+[2026-12-15T04:41:03] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T04:41:03] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T04:41:03] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T04:41:03] z sanity: mean=0.143 sd=4.162
+[2026-12-15T04:41:03] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T04:41:03] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T04:51:03] restored accumulated totals for 496 players
+[2026-12-15T04:51:03] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T04:51:05] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T04:51:09] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T04:51:17] source offline: nba-cdn
+[2026-12-15T04:51:18] source online: espn
+[2026-12-15T04:51:23] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T04:51:23] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T04:51:23] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T04:51:23] z sanity: mean=0.143 sd=4.162
+[2026-12-15T04:51:23] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T04:51:23] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T05:01:23] restored accumulated totals for 496 players
+[2026-12-15T05:01:23] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T05:01:25] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T05:01:29] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T05:01:37] source offline: nba-cdn
+[2026-12-15T05:01:38] source online: espn
+[2026-12-15T05:01:42] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T05:01:42] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T05:01:42] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T05:01:42] z sanity: mean=0.143 sd=4.162
+[2026-12-15T05:01:42] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T05:01:42] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T05:11:43] restored accumulated totals for 496 players
+[2026-12-15T05:11:43] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T05:11:45] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T05:11:49] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T05:11:57] source offline: nba-cdn
+[2026-12-15T05:11:57] source online: espn
+[2026-12-15T05:12:02] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T05:12:02] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T05:12:02] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T05:12:02] z sanity: mean=0.143 sd=4.162
+[2026-12-15T05:12:02] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T05:12:02] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T05:22:02] restored accumulated totals for 496 players
+[2026-12-15T05:22:03] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T05:22:05] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T05:22:09] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T05:22:17] source offline: nba-cdn
+[2026-12-15T05:22:17] source online: espn
+[2026-12-15T05:22:23] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T05:22:23] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T05:22:23] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T05:22:23] z sanity: mean=0.143 sd=4.162
+[2026-12-15T05:22:23] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T05:22:23] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T05:32:23] restored accumulated totals for 496 players
+[2026-12-15T05:32:23] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T05:32:25] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T05:32:30] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T05:32:38] source offline: nba-cdn
+[2026-12-15T05:32:38] source online: espn
+[2026-12-15T05:32:43] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T05:32:43] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T05:32:43] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T05:32:43] z sanity: mean=0.143 sd=4.162
+[2026-12-15T05:32:43] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T05:32:43] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T05:42:43] restored accumulated totals for 496 players
+[2026-12-15T05:42:43] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T05:42:45] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T05:42:49] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T05:42:57] source offline: nba-cdn
+[2026-12-15T05:42:58] source online: espn
+[2026-12-15T05:43:02] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T05:43:02] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T05:43:02] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T05:43:02] z sanity: mean=0.143 sd=4.162
+[2026-12-15T05:43:02] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T05:43:02] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T05:53:03] restored accumulated totals for 496 players
+[2026-12-15T05:53:03] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T05:53:05] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T05:53:09] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T05:53:17] source offline: nba-cdn
+[2026-12-15T05:53:17] source online: espn
+[2026-12-15T05:53:23] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T05:53:23] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T05:53:23] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T05:53:23] z sanity: mean=0.143 sd=4.162
+[2026-12-15T05:53:23] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T05:53:23] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T06:03:23] restored accumulated totals for 496 players
+[2026-12-15T06:03:23] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T06:03:25] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T06:03:30] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T06:03:38] source offline: nba-cdn
+[2026-12-15T06:03:38] source online: espn
+[2026-12-15T06:03:42] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T06:03:42] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T06:03:42] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T06:03:42] z sanity: mean=0.143 sd=4.162
+[2026-12-15T06:03:42] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T06:03:42] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T06:13:43] restored accumulated totals for 496 players
+[2026-12-15T06:13:43] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T06:13:45] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T06:13:49] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T06:13:57] source offline: nba-cdn
+[2026-12-15T06:13:57] source online: espn
+[2026-12-15T06:14:02] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T06:14:02] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T06:14:02] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T06:14:02] z sanity: mean=0.143 sd=4.162
+[2026-12-15T06:14:02] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T06:14:02] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T06:24:03] restored accumulated totals for 496 players
+[2026-12-15T06:24:03] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T06:24:05] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T06:24:09] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T06:24:17] source offline: nba-cdn
+[2026-12-15T06:24:17] source online: espn
+[2026-12-15T06:24:22] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T06:24:22] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T06:24:22] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T06:24:22] z sanity: mean=0.143 sd=4.162
+[2026-12-15T06:24:22] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T06:24:22] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T06:34:22] restored accumulated totals for 496 players
+[2026-12-15T06:34:23] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T06:34:25] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T06:34:29] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T06:34:37] source offline: nba-cdn
+[2026-12-15T06:34:37] source online: espn
+[2026-12-15T06:34:42] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T06:34:42] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T06:34:42] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T06:34:42] z sanity: mean=0.143 sd=4.162
+[2026-12-15T06:34:42] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T06:34:42] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T06:44:42] restored accumulated totals for 496 players
+[2026-12-15T06:44:43] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T06:44:46] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T06:44:50] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T06:44:58] source offline: nba-cdn
+[2026-12-15T06:44:58] source online: espn
+[2026-12-15T06:45:03] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T06:45:03] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T06:45:03] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T06:45:03] z sanity: mean=0.143 sd=4.162
+[2026-12-15T06:45:03] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T06:45:03] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T06:55:03] restored accumulated totals for 496 players
+[2026-12-15T06:55:03] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T06:55:05] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T06:55:09] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T06:55:18] source offline: nba-cdn
+[2026-12-15T06:55:18] source online: espn
+[2026-12-15T06:55:23] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T06:55:23] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T06:55:23] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T06:55:23] z sanity: mean=0.143 sd=4.162
+[2026-12-15T06:55:23] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T06:55:23] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T07:05:23] restored accumulated totals for 496 players
+[2026-12-15T07:05:23] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T07:05:25] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T07:05:29] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T07:05:37] source offline: nba-cdn
+[2026-12-15T07:05:38] source online: espn
+[2026-12-15T07:05:42] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T07:05:42] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T07:05:42] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T07:05:42] z sanity: mean=0.143 sd=4.162
+[2026-12-15T07:05:42] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T07:05:42] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T07:15:43] restored accumulated totals for 496 players
+[2026-12-15T07:15:43] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T07:15:45] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T07:15:49] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T07:15:57] source offline: nba-cdn
+[2026-12-15T07:15:57] source online: espn
+[2026-12-15T07:16:02] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T07:16:02] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T07:16:02] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T07:16:02] z sanity: mean=0.143 sd=4.162
+[2026-12-15T07:16:02] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T07:16:02] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T07:26:02] restored accumulated totals for 496 players
+[2026-12-15T07:26:03] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T07:26:05] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T07:26:09] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T07:26:17] source offline: nba-cdn
+[2026-12-15T07:26:18] source online: espn
+[2026-12-15T07:26:23] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T07:26:23] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T07:26:23] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T07:26:23] z sanity: mean=0.143 sd=4.162
+[2026-12-15T07:26:23] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T07:26:23] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T07:36:23] restored accumulated totals for 496 players
+[2026-12-15T07:36:25] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T07:36:27] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T07:36:31] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T07:36:39] source offline: nba-cdn
+[2026-12-15T07:36:39] source online: espn
+[2026-12-15T07:36:44] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T07:36:44] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T07:36:44] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T07:36:44] z sanity: mean=0.143 sd=4.162
+[2026-12-15T07:36:44] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T07:36:44] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T07:46:44] restored accumulated totals for 496 players
+[2026-12-15T07:46:44] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T07:46:47] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T07:46:51] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T07:46:59] source offline: nba-cdn
+[2026-12-15T07:46:59] source online: espn
+[2026-12-15T07:47:04] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T07:47:04] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T07:47:04] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T07:47:04] z sanity: mean=0.143 sd=4.162
+[2026-12-15T07:47:04] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T07:47:04] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T07:57:04] restored accumulated totals for 496 players
+[2026-12-15T07:57:04] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T07:57:06] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T07:57:10] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T07:57:18] source offline: nba-cdn
+[2026-12-15T07:57:19] source online: espn
+[2026-12-15T07:57:23] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T07:57:23] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T07:57:23] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T07:57:23] z sanity: mean=0.143 sd=4.162
+[2026-12-15T07:57:23] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T07:57:23] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T08:07:24] restored accumulated totals for 496 players
+[2026-12-15T08:07:25] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T08:07:27] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T08:07:31] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T08:07:39] source offline: nba-cdn
+[2026-12-15T08:07:40] source online: espn
+[2026-12-15T08:07:44] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T08:07:44] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T08:07:44] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T08:07:44] z sanity: mean=0.143 sd=4.162
+[2026-12-15T08:07:44] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T08:07:44] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T08:17:45] restored accumulated totals for 496 players
+[2026-12-15T08:17:45] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T08:17:47] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T08:17:51] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T08:17:59] source offline: nba-cdn
+[2026-12-15T08:17:59] source online: espn
+[2026-12-15T08:18:04] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T08:18:04] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T08:18:04] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T08:18:04] z sanity: mean=0.143 sd=4.162
+[2026-12-15T08:18:04] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T08:18:04] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T08:28:04] restored accumulated totals for 496 players
+[2026-12-15T08:28:04] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T08:28:07] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T08:28:11] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T08:28:19] source offline: nba-cdn
+[2026-12-15T08:28:19] source online: espn
+[2026-12-15T08:28:24] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T08:28:24] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T08:28:24] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T08:28:24] z sanity: mean=0.143 sd=4.162
+[2026-12-15T08:28:24] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T08:28:24] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T08:38:24] restored accumulated totals for 496 players
+[2026-12-15T08:38:24] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T08:38:26] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T08:38:31] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T08:38:39] source offline: nba-cdn
+[2026-12-15T08:38:39] source online: espn
+[2026-12-15T08:38:44] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T08:38:44] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T08:38:44] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T08:38:44] z sanity: mean=0.143 sd=4.162
+[2026-12-15T08:38:44] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T08:38:44] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T08:48:44] restored accumulated totals for 496 players
+[2026-12-15T08:48:44] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T08:48:46] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T08:48:50] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T08:48:58] source offline: nba-cdn
+[2026-12-15T08:48:59] source online: espn
+[2026-12-15T08:49:04] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T08:49:04] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T08:49:04] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T08:49:04] z sanity: mean=0.143 sd=4.162
+[2026-12-15T08:49:04] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T08:49:04] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T08:59:04] restored accumulated totals for 496 players
+[2026-12-15T08:59:04] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T08:59:06] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T08:59:10] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T08:59:19] source offline: nba-cdn
+[2026-12-15T08:59:19] source online: espn
+[2026-12-15T08:59:23] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T08:59:23] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T08:59:23] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T08:59:23] z sanity: mean=0.143 sd=4.162
+[2026-12-15T08:59:23] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T08:59:23] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T09:09:24] restored accumulated totals for 496 players
+[2026-12-15T09:09:24] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T09:09:26] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T09:09:31] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T09:09:39] source offline: nba-cdn
+[2026-12-15T09:09:39] source online: espn
+[2026-12-15T09:09:44] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T09:09:44] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T09:09:44] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T09:09:44] z sanity: mean=0.143 sd=4.162
+[2026-12-15T09:09:44] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T09:09:44] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T09:19:44] restored accumulated totals for 496 players
+[2026-12-15T09:19:44] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T09:19:46] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T09:19:51] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T09:19:59] source offline: nba-cdn
+[2026-12-15T09:19:59] source online: espn
+[2026-12-15T09:20:03] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T09:20:04] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T09:20:04] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T09:20:04] z sanity: mean=0.143 sd=4.162
+[2026-12-15T09:20:04] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T09:20:04] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T09:30:04] restored accumulated totals for 496 players
+[2026-12-15T09:30:04] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T09:30:06] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T09:30:10] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T09:30:19] source offline: nba-cdn
+[2026-12-15T09:30:19] source online: espn
+[2026-12-15T09:30:24] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T09:30:24] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T09:30:24] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T09:30:24] z sanity: mean=0.143 sd=4.162
+[2026-12-15T09:30:24] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T09:30:24] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T09:40:24] restored accumulated totals for 496 players
+[2026-12-15T09:40:24] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T09:40:27] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T09:40:31] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T09:40:39] source offline: nba-cdn
+[2026-12-15T09:40:39] source online: espn
+[2026-12-15T09:40:44] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T09:40:44] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T09:40:44] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T09:40:44] z sanity: mean=0.143 sd=4.162
+[2026-12-15T09:40:44] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T09:40:44] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T09:50:44] restored accumulated totals for 496 players
+[2026-12-15T09:50:45] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T09:50:47] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T09:50:51] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T09:50:59] source offline: nba-cdn
+[2026-12-15T09:50:59] source online: espn
+[2026-12-15T09:51:04] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T09:51:04] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T09:51:04] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T09:51:04] z sanity: mean=0.143 sd=4.162
+[2026-12-15T09:51:04] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T09:51:04] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T10:01:04] restored accumulated totals for 496 players
+[2026-12-15T10:01:04] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T10:01:06] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T10:01:11] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T10:01:19] source offline: nba-cdn
+[2026-12-15T10:01:19] source online: espn
+[2026-12-15T10:01:23] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T10:01:23] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T10:01:23] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T10:01:23] z sanity: mean=0.143 sd=4.162
+[2026-12-15T10:01:23] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T10:01:23] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T10:05:34] restored accumulated totals for 496 players
+[2026-12-15T10:05:34] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T10:05:36] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T10:05:41] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T10:05:49] source offline: nba-cdn
+[2026-12-15T10:05:49] source online: espn
+[2026-12-15T10:06:08] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T10:06:08] roster expansion: 40 players without tracked games
+[2026-12-15T10:06:08] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T10:06:08] z sanity: mean=0.132 sd=4.004
+[2026-12-15T10:06:08] mode=update source=espn finals_detected=0 new_game_lines=0 players=496+40 verify=PASS
+[2026-12-15T10:06:09] published 536 players (496 ranked, 40 roster-only) -> data.json (snapshot data-20261215-1006.json)
+[2026-12-15T10:11:24] restored accumulated totals for 496 players
+[2026-12-15T10:11:24] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T10:11:26] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T10:11:30] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T10:11:38] source offline: nba-cdn
+[2026-12-15T10:11:38] source online: espn
+[2026-12-15T10:11:43] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T10:11:43] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T10:11:43] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T10:11:43] z sanity: mean=0.143 sd=4.162
+[2026-12-15T10:11:43] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T10:11:43] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T10:21:44] restored accumulated totals for 496 players
+[2026-12-15T10:21:44] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T10:21:46] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T10:21:50] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T10:21:58] source offline: nba-cdn
+[2026-12-15T10:21:58] source online: espn
+[2026-12-15T10:22:03] skipped 13 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T10:22:03] game log: 388 players with recent entries (0 lines stored)
+[2026-12-15T10:22:03] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T10:22:03] z sanity: mean=0.143 sd=4.162
+[2026-12-15T10:22:03] mode=live source=espn finals_detected=0 new_game_lines=0 players=496+0 verify=FAIL
+[2026-12-15T10:22:03] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T10:32:04] restored accumulated totals for 496 players
+[2026-12-15T10:32:04] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T10:32:06] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T10:32:10] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T10:32:18] source offline: nba-cdn
+[2026-12-15T10:32:18] source online: espn
+[2026-12-15T10:32:23] skipped 12 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T10:32:23] processed 401910106 (PHI@ORL, 2026-12-14) — 26 player lines
+[2026-12-15T10:32:23] game log: 390 players with recent entries (26 lines stored)
+[2026-12-15T10:32:23] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T10:32:23] z sanity: mean=0.144 sd=4.162
+[2026-12-15T10:32:23] mode=live source=espn finals_detected=0 new_game_lines=26 players=496+0 verify=FAIL
+[2026-12-15T10:32:23] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T10:42:24] restored accumulated totals for 496 players
+[2026-12-15T10:42:24] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T10:42:26] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T10:42:30] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T10:42:38] source offline: nba-cdn
+[2026-12-15T10:42:39] source online: espn
+[2026-12-15T10:42:45] skipped 10 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T10:42:45] processed 401910104 (TOR@CHO, 2026-12-14) — 23 player lines
+[2026-12-15T10:42:45] processed 401910105 (BRK@DET, 2026-12-14) — 21 player lines
+[2026-12-15T10:42:46] processed 401910106 (PHI@ORL, 2026-12-14) — 26 player lines
+[2026-12-15T10:42:46] game log: 391 players with recent entries (70 lines stored)
+[2026-12-15T10:42:46] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T10:42:46] z sanity: mean=0.139 sd=4.147
+[2026-12-15T10:42:46] mode=live source=espn finals_detected=0 new_game_lines=70 players=496+0 verify=FAIL
+[2026-12-15T10:42:46] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T10:52:46] restored accumulated totals for 496 players
+[2026-12-15T10:52:46] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T10:52:48] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T10:52:52] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T10:53:00] source offline: nba-cdn
+[2026-12-15T10:53:01] source online: espn
+[2026-12-15T10:53:05] skipped 10 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T10:53:06] processed 401910104 (TOR@CHO, 2026-12-14) — 23 player lines
+[2026-12-15T10:53:06] processed 401910105 (BRK@DET, 2026-12-14) — 21 player lines
+[2026-12-15T10:53:07] processed 401910106 (PHI@ORL, 2026-12-14) — 26 player lines
+[2026-12-15T10:53:07] game log: 391 players with recent entries (70 lines stored)
+[2026-12-15T10:53:07] ALERT: player count anomaly: 536 -> 496 (target 525)
+[2026-12-15T10:53:07] z sanity: mean=0.139 sd=4.147
+[2026-12-15T10:53:07] mode=live source=espn finals_detected=0 new_game_lines=70 players=496+0 verify=FAIL
+[2026-12-15T10:53:07] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T11:03:07] restored accumulated totals for 496 players
+[2026-12-15T11:03:07] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T11:03:09] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T11:03:13] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T11:03:21] source offline: nba-cdn
+[2026-12-15T11:03:21] source online: espn
+[2026-12-15T11:03:26] skipped 9 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T11:03:27] processed 401910104 (TOR@CHO, 2026-12-14) — 23 player lines
+[2026-12-15T11:03:27] processed 401910105 (BRK@DET, 2026-12-14) — 21 player lines
+[2026-12-15T11:03:28] processed 401910106 (PHI@ORL, 2026-12-14) — 26 player lines
+[2026-12-15T11:03:29] processed 401910107 (WAS@BOS, 2026-12-14) — 25 player lines
+[2026-12-15T11:03:29] game log: 395 players with recent entries (95 lines stored)
+[2026-12-15T11:03:29] ALERT: player count anomaly: 536 -> 497 (target 525)
+[2026-12-15T11:03:29] z sanity: mean=0.127 sd=4.137
+[2026-12-15T11:03:29] mode=live source=espn finals_detected=0 new_game_lines=95 players=497+0 verify=FAIL
+[2026-12-15T11:03:29] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T11:13:29] restored accumulated totals for 496 players
+[2026-12-15T11:13:31] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T11:13:33] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T11:13:37] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T11:13:45] source offline: nba-cdn
+[2026-12-15T11:13:45] source online: espn
+[2026-12-15T11:13:50] skipped 9 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T11:13:50] processed 401910104 (TOR@CHO, 2026-12-14) — 23 player lines
+[2026-12-15T11:13:51] processed 401910105 (BRK@DET, 2026-12-14) — 21 player lines
+[2026-12-15T11:13:51] processed 401910106 (PHI@ORL, 2026-12-14) — 26 player lines
+[2026-12-15T11:13:51] processed 401910107 (WAS@BOS, 2026-12-14) — 25 player lines
+[2026-12-15T11:13:51] game log: 395 players with recent entries (95 lines stored)
+[2026-12-15T11:13:51] ALERT: player count anomaly: 536 -> 497 (target 525)
+[2026-12-15T11:13:51] z sanity: mean=0.127 sd=4.137
+[2026-12-15T11:13:51] mode=live source=espn finals_detected=0 new_game_lines=95 players=497+0 verify=FAIL
+[2026-12-15T11:13:51] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T11:23:52] restored accumulated totals for 496 players
+[2026-12-15T11:23:52] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T11:23:54] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T11:23:58] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T11:24:06] source offline: nba-cdn
+[2026-12-15T11:24:07] source online: espn
+[2026-12-15T11:24:11] skipped 9 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T11:24:12] processed 401910104 (TOR@CHO, 2026-12-14) — 23 player lines
+[2026-12-15T11:24:12] processed 401910105 (BRK@DET, 2026-12-14) — 21 player lines
+[2026-12-15T11:24:13] processed 401910106 (PHI@ORL, 2026-12-14) — 26 player lines
+[2026-12-15T11:24:13] processed 401910107 (WAS@BOS, 2026-12-14) — 25 player lines
+[2026-12-15T11:24:13] game log: 395 players with recent entries (95 lines stored)
+[2026-12-15T11:24:13] ALERT: player count anomaly: 536 -> 497 (target 525)
+[2026-12-15T11:24:13] z sanity: mean=0.127 sd=4.137
+[2026-12-15T11:24:13] mode=live source=espn finals_detected=0 new_game_lines=95 players=497+0 verify=FAIL
+[2026-12-15T11:24:13] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T11:34:14] restored accumulated totals for 496 players
+[2026-12-15T11:34:14] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T11:34:16] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T11:34:20] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T11:34:28] source offline: nba-cdn
+[2026-12-15T11:34:28] source online: espn
+[2026-12-15T11:34:33] skipped 7 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T11:34:34] processed 401910104 (TOR@CHO, 2026-12-14) — 23 player lines
+[2026-12-15T11:34:35] processed 401910105 (BRK@DET, 2026-12-14) — 21 player lines
+[2026-12-15T11:34:35] processed 401910106 (PHI@ORL, 2026-12-14) — 26 player lines
+[2026-12-15T11:34:36] processed 401910107 (WAS@BOS, 2026-12-14) — 25 player lines
+[2026-12-15T11:34:36] processed 401910108 (MIA@CHI, 2026-12-14) — 20 player lines
+[2026-12-15T11:34:37] processed 401910109 (MIL@DAL, 2026-12-14) — 22 player lines
+[2026-12-15T11:34:37] game log: 393 players with recent entries (137 lines stored)
+[2026-12-15T11:34:37] ALERT: player count anomaly: 536 -> 497 (target 525)
+[2026-12-15T11:34:37] z sanity: mean=0.127 sd=4.139
+[2026-12-15T11:34:37] mode=live source=espn finals_detected=0 new_game_lines=137 players=497+0 verify=FAIL
+[2026-12-15T11:34:37] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T11:44:37] restored accumulated totals for 496 players
+[2026-12-15T11:44:37] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T11:44:39] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T11:44:43] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T11:44:51] source offline: nba-cdn
+[2026-12-15T11:44:52] source online: espn
+[2026-12-15T11:44:56] skipped 6 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T11:44:57] processed 401910104 (TOR@CHO, 2026-12-14) — 23 player lines
+[2026-12-15T11:44:58] processed 401910105 (BRK@DET, 2026-12-14) — 21 player lines
+[2026-12-15T11:44:58] processed 401910106 (PHI@ORL, 2026-12-14) — 26 player lines
+[2026-12-15T11:44:59] processed 401910107 (WAS@BOS, 2026-12-14) — 25 player lines
+[2026-12-15T11:44:59] processed 401910108 (MIA@CHI, 2026-12-14) — 20 player lines
+[2026-12-15T11:45:00] processed 401910109 (MIL@DAL, 2026-12-14) — 22 player lines
+[2026-12-15T11:45:00] processed 401910110 (GSW@MEM, 2026-12-14) — 22 player lines
+[2026-12-15T11:45:00] game log: 389 players with recent entries (159 lines stored)
+[2026-12-15T11:45:00] ALERT: player count anomaly: 536 -> 497 (target 525)
+[2026-12-15T11:45:00] z sanity: mean=0.128 sd=4.142
+[2026-12-15T11:45:00] mode=live source=espn finals_detected=0 new_game_lines=159 players=497+0 verify=FAIL
+[2026-12-15T11:45:00] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T11:55:01] restored accumulated totals for 496 players
+[2026-12-15T11:55:01] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T11:55:03] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T11:55:07] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T11:55:15] source offline: nba-cdn
+[2026-12-15T11:55:15] source online: espn
+[2026-12-15T11:55:20] skipped 6 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T11:55:21] processed 401910104 (TOR@CHO, 2026-12-14) — 23 player lines
+[2026-12-15T11:55:21] processed 401910105 (BRK@DET, 2026-12-14) — 21 player lines
+[2026-12-15T11:55:22] processed 401910106 (PHI@ORL, 2026-12-14) — 26 player lines
+[2026-12-15T11:55:23] processed 401910107 (WAS@BOS, 2026-12-14) — 25 player lines
+[2026-12-15T11:55:23] processed 401910108 (MIA@CHI, 2026-12-14) — 20 player lines
+[2026-12-15T11:55:24] processed 401910109 (MIL@DAL, 2026-12-14) — 22 player lines
+[2026-12-15T11:55:25] processed 401910110 (GSW@MEM, 2026-12-14) — 22 player lines
+[2026-12-15T11:55:25] game log: 389 players with recent entries (159 lines stored)
+[2026-12-15T11:55:25] ALERT: player count anomaly: 536 -> 497 (target 525)
+[2026-12-15T11:55:25] z sanity: mean=0.128 sd=4.142
+[2026-12-15T11:55:25] mode=live source=espn finals_detected=0 new_game_lines=159 players=497+0 verify=FAIL
+[2026-12-15T11:55:25] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T12:05:25] restored accumulated totals for 496 players
+[2026-12-15T12:05:25] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T12:05:27] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T12:05:32] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T12:05:40] source offline: nba-cdn
+[2026-12-15T12:05:40] source online: espn
+[2026-12-15T12:05:45] skipped 5 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T12:05:46] processed 401910104 (TOR@CHO, 2026-12-14) — 23 player lines
+[2026-12-15T12:05:46] processed 401910105 (BRK@DET, 2026-12-14) — 21 player lines
+[2026-12-15T12:05:46] processed 401910106 (PHI@ORL, 2026-12-14) — 26 player lines
+[2026-12-15T12:05:47] processed 401910107 (WAS@BOS, 2026-12-14) — 25 player lines
+[2026-12-15T12:05:47] processed 401910108 (MIA@CHI, 2026-12-14) — 20 player lines
+[2026-12-15T12:05:47] processed 401910109 (MIL@DAL, 2026-12-14) — 22 player lines
+[2026-12-15T12:05:48] processed 401910110 (GSW@MEM, 2026-12-14) — 22 player lines
+[2026-12-15T12:05:48] processed 401910111 (NYK@HOU, 2026-12-14) — 20 player lines
+[2026-12-15T12:05:48] game log: 388 players with recent entries (179 lines stored)
+[2026-12-15T12:05:48] ALERT: player count anomaly: 536 -> 497 (target 525)
+[2026-12-15T12:05:48] z sanity: mean=0.130 sd=4.144
+[2026-12-15T12:05:48] mode=live source=espn finals_detected=0 new_game_lines=179 players=497+0 verify=FAIL
+[2026-12-15T12:05:48] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T12:15:49] restored accumulated totals for 496 players
+[2026-12-15T12:15:49] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T12:15:51] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T12:15:55] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T12:16:03] source offline: nba-cdn
+[2026-12-15T12:16:03] source online: espn
+[2026-12-15T12:16:08] skipped 5 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T12:16:09] processed 401910104 (TOR@CHO, 2026-12-14) — 23 player lines
+[2026-12-15T12:16:09] processed 401910105 (BRK@DET, 2026-12-14) — 21 player lines
+[2026-12-15T12:16:09] processed 401910106 (PHI@ORL, 2026-12-14) — 26 player lines
+[2026-12-15T12:16:10] processed 401910107 (WAS@BOS, 2026-12-14) — 25 player lines
+[2026-12-15T12:16:10] processed 401910108 (MIA@CHI, 2026-12-14) — 20 player lines
+[2026-12-15T12:16:10] processed 401910109 (MIL@DAL, 2026-12-14) — 22 player lines
+[2026-12-15T12:16:11] processed 401910110 (GSW@MEM, 2026-12-14) — 22 player lines
+[2026-12-15T12:16:11] processed 401910111 (NYK@HOU, 2026-12-14) — 20 player lines
+[2026-12-15T12:16:11] game log: 388 players with recent entries (179 lines stored)
+[2026-12-15T12:16:11] ALERT: player count anomaly: 536 -> 497 (target 525)
+[2026-12-15T12:16:11] z sanity: mean=0.130 sd=4.144
+[2026-12-15T12:16:11] mode=live source=espn finals_detected=0 new_game_lines=179 players=497+0 verify=FAIL
+[2026-12-15T12:16:11] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T12:26:12] restored accumulated totals for 496 players
+[2026-12-15T12:26:12] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T12:26:14] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T12:26:18] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T12:26:26] source offline: nba-cdn
+[2026-12-15T12:26:26] source online: espn
+[2026-12-15T12:26:31] skipped 3 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T12:26:32] processed 401910104 (TOR@CHO, 2026-12-14) — 23 player lines
+[2026-12-15T12:26:32] processed 401910105 (BRK@DET, 2026-12-14) — 21 player lines
+[2026-12-15T12:26:32] processed 401910106 (PHI@ORL, 2026-12-14) — 26 player lines
+[2026-12-15T12:26:33] processed 401910107 (WAS@BOS, 2026-12-14) — 25 player lines
+[2026-12-15T12:26:33] processed 401910108 (MIA@CHI, 2026-12-14) — 20 player lines
+[2026-12-15T12:26:34] processed 401910109 (MIL@DAL, 2026-12-14) — 22 player lines
+[2026-12-15T12:26:34] processed 401910110 (GSW@MEM, 2026-12-14) — 22 player lines
+[2026-12-15T12:26:35] processed 401910111 (NYK@HOU, 2026-12-14) — 20 player lines
+[2026-12-15T12:26:35] processed 401910112 (ATL@PHO, 2026-12-14) — 24 player lines
+[2026-12-15T12:26:35] processed 401910113 (MIN@UTA, 2026-12-14) — 21 player lines
+[2026-12-15T12:26:35] game log: 393 players with recent entries (224 lines stored)
+[2026-12-15T12:26:35] ALERT: player count anomaly: 536 -> 499 (target 525)
+[2026-12-15T12:26:35] z sanity: mean=0.134 sd=4.156
+[2026-12-15T12:26:35] mode=live source=espn finals_detected=0 new_game_lines=224 players=499+0 verify=FAIL
+[2026-12-15T12:26:35] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T12:36:36] restored accumulated totals for 496 players
+[2026-12-15T12:36:36] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T12:36:38] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T12:36:42] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T12:36:50] source offline: nba-cdn
+[2026-12-15T12:36:50] source online: espn
+[2026-12-15T12:36:55] skipped 3 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T12:36:56] processed 401910104 (TOR@CHO, 2026-12-14) — 23 player lines
+[2026-12-15T12:36:56] processed 401910105 (BRK@DET, 2026-12-14) — 21 player lines
+[2026-12-15T12:36:57] processed 401910106 (PHI@ORL, 2026-12-14) — 26 player lines
+[2026-12-15T12:36:57] processed 401910107 (WAS@BOS, 2026-12-14) — 25 player lines
+[2026-12-15T12:36:58] processed 401910108 (MIA@CHI, 2026-12-14) — 20 player lines
+[2026-12-15T12:36:58] processed 401910109 (MIL@DAL, 2026-12-14) — 22 player lines
+[2026-12-15T12:36:59] processed 401910110 (GSW@MEM, 2026-12-14) — 22 player lines
+[2026-12-15T12:36:59] processed 401910111 (NYK@HOU, 2026-12-14) — 20 player lines
+[2026-12-15T12:37:00] processed 401910112 (ATL@PHO, 2026-12-14) — 24 player lines
+[2026-12-15T12:37:00] processed 401910113 (MIN@UTA, 2026-12-14) — 21 player lines
+[2026-12-15T12:37:00] game log: 393 players with recent entries (224 lines stored)
+[2026-12-15T12:37:00] ALERT: player count anomaly: 536 -> 499 (target 525)
+[2026-12-15T12:37:00] z sanity: mean=0.134 sd=4.156
+[2026-12-15T12:37:00] mode=live source=espn finals_detected=0 new_game_lines=224 players=499+0 verify=FAIL
+[2026-12-15T12:37:00] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T12:47:00] restored accumulated totals for 496 players
+[2026-12-15T12:47:01] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T12:47:03] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T12:47:07] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T12:47:15] source offline: nba-cdn
+[2026-12-15T12:47:16] source online: espn
+[2026-12-15T12:47:21] skipped 3 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T12:47:21] processed 401910104 (TOR@CHO, 2026-12-14) — 23 player lines
+[2026-12-15T12:47:22] processed 401910105 (BRK@DET, 2026-12-14) — 21 player lines
+[2026-12-15T12:47:22] processed 401910106 (PHI@ORL, 2026-12-14) — 26 player lines
+[2026-12-15T12:47:22] processed 401910107 (WAS@BOS, 2026-12-14) — 25 player lines
+[2026-12-15T12:47:23] processed 401910108 (MIA@CHI, 2026-12-14) — 20 player lines
+[2026-12-15T12:47:24] processed 401910109 (MIL@DAL, 2026-12-14) — 22 player lines
+[2026-12-15T12:47:24] processed 401910110 (GSW@MEM, 2026-12-14) — 22 player lines
+[2026-12-15T12:47:25] processed 401910111 (NYK@HOU, 2026-12-14) — 20 player lines
+[2026-12-15T12:47:25] processed 401910112 (ATL@PHO, 2026-12-14) — 24 player lines
+[2026-12-15T12:47:26] processed 401910113 (MIN@UTA, 2026-12-14) — 21 player lines
+[2026-12-15T12:47:26] game log: 393 players with recent entries (224 lines stored)
+[2026-12-15T12:47:26] ALERT: player count anomaly: 536 -> 499 (target 525)
+[2026-12-15T12:47:26] z sanity: mean=0.134 sd=4.156
+[2026-12-15T12:47:26] mode=live source=espn finals_detected=0 new_game_lines=224 players=499+0 verify=FAIL
+[2026-12-15T12:47:26] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T12:57:26] restored accumulated totals for 496 players
+[2026-12-15T12:57:26] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T12:57:28] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T12:57:32] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T12:57:40] source offline: nba-cdn
+[2026-12-15T12:57:41] source online: espn
+[2026-12-15T12:57:45] skipped 3 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T12:57:46] processed 401910104 (TOR@CHO, 2026-12-14) — 23 player lines
+[2026-12-15T12:57:46] processed 401910105 (BRK@DET, 2026-12-14) — 21 player lines
+[2026-12-15T12:57:46] processed 401910106 (PHI@ORL, 2026-12-14) — 26 player lines
+[2026-12-15T12:57:47] processed 401910107 (WAS@BOS, 2026-12-14) — 25 player lines
+[2026-12-15T12:57:47] processed 401910108 (MIA@CHI, 2026-12-14) — 20 player lines
+[2026-12-15T12:57:47] processed 401910109 (MIL@DAL, 2026-12-14) — 22 player lines
+[2026-12-15T12:57:48] processed 401910110 (GSW@MEM, 2026-12-14) — 22 player lines
+[2026-12-15T12:57:48] processed 401910111 (NYK@HOU, 2026-12-14) — 20 player lines
+[2026-12-15T12:57:49] processed 401910112 (ATL@PHO, 2026-12-14) — 24 player lines
+[2026-12-15T12:57:49] processed 401910113 (MIN@UTA, 2026-12-14) — 21 player lines
+[2026-12-15T12:57:49] game log: 393 players with recent entries (224 lines stored)
+[2026-12-15T12:57:49] ALERT: player count anomaly: 536 -> 499 (target 525)
+[2026-12-15T12:57:49] z sanity: mean=0.134 sd=4.156
+[2026-12-15T12:57:49] mode=live source=espn finals_detected=0 new_game_lines=224 players=499+0 verify=FAIL
+[2026-12-15T12:57:49] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T13:07:49] restored accumulated totals for 496 players
+[2026-12-15T13:07:49] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T13:07:52] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T13:07:56] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T13:08:04] source offline: nba-cdn
+[2026-12-15T13:08:04] source online: espn
+[2026-12-15T13:08:09] skipped 3 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T13:08:09] processed 401910104 (TOR@CHO, 2026-12-14) — 23 player lines
+[2026-12-15T13:08:10] processed 401910105 (BRK@DET, 2026-12-14) — 21 player lines
+[2026-12-15T13:08:10] processed 401910106 (PHI@ORL, 2026-12-14) — 26 player lines
+[2026-12-15T13:08:10] processed 401910107 (WAS@BOS, 2026-12-14) — 25 player lines
+[2026-12-15T13:08:11] processed 401910108 (MIA@CHI, 2026-12-14) — 20 player lines
+[2026-12-15T13:08:11] processed 401910109 (MIL@DAL, 2026-12-14) — 22 player lines
+[2026-12-15T13:08:11] processed 401910110 (GSW@MEM, 2026-12-14) — 22 player lines
+[2026-12-15T13:08:12] processed 401910111 (NYK@HOU, 2026-12-14) — 20 player lines
+[2026-12-15T13:08:12] processed 401910112 (ATL@PHO, 2026-12-14) — 24 player lines
+[2026-12-15T13:08:13] processed 401910113 (MIN@UTA, 2026-12-14) — 21 player lines
+[2026-12-15T13:08:13] game log: 393 players with recent entries (224 lines stored)
+[2026-12-15T13:08:13] ALERT: player count anomaly: 536 -> 499 (target 525)
+[2026-12-15T13:08:13] z sanity: mean=0.134 sd=4.156
+[2026-12-15T13:08:13] mode=live source=espn finals_detected=0 new_game_lines=224 players=499+0 verify=FAIL
+[2026-12-15T13:08:13] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T13:38:29] restored accumulated totals for 496 players
+[2026-12-15T13:38:30] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T13:38:32] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T13:38:36] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T13:38:44] source offline: nba-cdn
+[2026-12-15T13:38:44] source online: espn
+[2026-12-15T13:39:04] skipped 2 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T13:39:04] processed 401910104 (TOR@CHO, 2026-12-14) — 23 player lines
+[2026-12-15T13:39:04] processed 401910105 (BRK@DET, 2026-12-14) — 21 player lines
+[2026-12-15T13:39:04] processed 401910106 (PHI@ORL, 2026-12-14) — 26 player lines
+[2026-12-15T13:39:04] processed 401910107 (WAS@BOS, 2026-12-14) — 25 player lines
+[2026-12-15T13:39:04] processed 401910108 (MIA@CHI, 2026-12-14) — 20 player lines
+[2026-12-15T13:39:04] processed 401910109 (MIL@DAL, 2026-12-14) — 22 player lines
+[2026-12-15T13:39:05] processed 401910110 (GSW@MEM, 2026-12-14) — 22 player lines
+[2026-12-15T13:39:06] processed 401910111 (NYK@HOU, 2026-12-14) — 20 player lines
+[2026-12-15T13:39:06] processed 401910112 (ATL@PHO, 2026-12-14) — 24 player lines
+[2026-12-15T13:39:06] processed 401910113 (MIN@UTA, 2026-12-14) — 21 player lines
+[2026-12-15T13:39:06] processed 401910114 (NOP@LAL, 2026-12-14) — 20 player lines
+[2026-12-15T13:39:06] roster expansion: 37 players without tracked games
+[2026-12-15T13:39:06] game log: 394 players with recent entries (244 lines stored)
+[2026-12-15T13:39:06] z sanity: mean=0.128 sd=4.011
+[2026-12-15T13:39:06] mode=update source=espn finals_detected=0 new_game_lines=244 players=499+37 verify=PASS
+[2026-12-15T13:39:07] published 536 players (499 ranked, 37 roster-only) -> data.json (snapshot data-20261215-1339.json)
+[2026-12-15T13:47:20] restored accumulated totals for 499 players
+[2026-12-15T13:47:20] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T13:47:23] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T13:47:27] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T13:47:35] source offline: nba-cdn
+[2026-12-15T13:47:35] source online: espn
+[2026-12-15T13:47:39] skipped 2 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T13:47:40] game log: 394 players with recent entries (0 lines stored)
+[2026-12-15T13:47:40] ALERT: player count anomaly: 536 -> 499 (target 525)
+[2026-12-15T13:47:40] z sanity: mean=0.137 sd=4.157
+[2026-12-15T13:47:40] mode=live source=espn finals_detected=0 new_game_lines=0 players=499+0 verify=FAIL
+[2026-12-15T13:47:40] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T13:57:40] restored accumulated totals for 499 players
+[2026-12-15T13:57:40] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T13:57:42] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T13:57:46] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T13:57:54] source offline: nba-cdn
+[2026-12-15T13:57:54] source online: espn
+[2026-12-15T13:57:59] skipped 2 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T13:57:59] game log: 394 players with recent entries (0 lines stored)
+[2026-12-15T13:57:59] ALERT: player count anomaly: 536 -> 499 (target 525)
+[2026-12-15T13:57:59] z sanity: mean=0.137 sd=4.157
+[2026-12-15T13:57:59] mode=live source=espn finals_detected=0 new_game_lines=0 players=499+0 verify=FAIL
+[2026-12-15T13:57:59] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T14:08:00] restored accumulated totals for 499 players
+[2026-12-15T14:08:00] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T14:08:02] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T14:08:06] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T14:08:14] source offline: nba-cdn
+[2026-12-15T14:08:14] source online: espn
+[2026-12-15T14:08:19] skipped 2 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T14:08:19] game log: 394 players with recent entries (0 lines stored)
+[2026-12-15T14:08:19] ALERT: player count anomaly: 536 -> 499 (target 525)
+[2026-12-15T14:08:19] z sanity: mean=0.137 sd=4.157
+[2026-12-15T14:08:19] mode=live source=espn finals_detected=0 new_game_lines=0 players=499+0 verify=FAIL
+[2026-12-15T14:08:19] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T14:18:19] restored accumulated totals for 499 players
+[2026-12-15T14:18:19] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T14:18:22] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T14:18:26] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T14:18:34] source offline: nba-cdn
+[2026-12-15T14:18:34] source online: espn
+[2026-12-15T14:18:39] skipped 2 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T14:18:39] game log: 394 players with recent entries (0 lines stored)
+[2026-12-15T14:18:39] ALERT: player count anomaly: 536 -> 499 (target 525)
+[2026-12-15T14:18:39] z sanity: mean=0.137 sd=4.157
+[2026-12-15T14:18:39] mode=live source=espn finals_detected=0 new_game_lines=0 players=499+0 verify=FAIL
+[2026-12-15T14:18:39] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T14:28:40] restored accumulated totals for 499 players
+[2026-12-15T14:28:40] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T14:28:42] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T14:28:46] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T14:28:54] source offline: nba-cdn
+[2026-12-15T14:28:54] source online: espn
+[2026-12-15T14:28:59] skipped 2 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T14:28:59] game log: 394 players with recent entries (0 lines stored)
+[2026-12-15T14:28:59] ALERT: player count anomaly: 536 -> 499 (target 525)
+[2026-12-15T14:28:59] z sanity: mean=0.137 sd=4.157
+[2026-12-15T14:28:59] mode=live source=espn finals_detected=0 new_game_lines=0 players=499+0 verify=FAIL
+[2026-12-15T14:28:59] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T14:38:59] restored accumulated totals for 499 players
+[2026-12-15T14:38:59] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T14:39:02] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T14:39:06] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T14:39:14] source offline: nba-cdn
+[2026-12-15T14:39:42] source online: espn
+[2026-12-15T14:39:47] skipped 2 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T14:39:47] game log: 394 players with recent entries (0 lines stored)
+[2026-12-15T14:39:47] ALERT: player count anomaly: 536 -> 499 (target 525)
+[2026-12-15T14:39:47] z sanity: mean=0.137 sd=4.157
+[2026-12-15T14:39:47] mode=live source=espn finals_detected=0 new_game_lines=0 players=499+0 verify=FAIL
+[2026-12-15T14:39:47] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T14:49:47] restored accumulated totals for 499 players
+[2026-12-15T14:49:47] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T14:49:49] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T14:49:53] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T14:50:02] source offline: nba-cdn
+[2026-12-15T14:50:02] source online: espn
+[2026-12-15T14:50:06] skipped 2 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T14:50:06] game log: 394 players with recent entries (0 lines stored)
+[2026-12-15T14:50:06] ALERT: player count anomaly: 536 -> 499 (target 525)
+[2026-12-15T14:50:06] z sanity: mean=0.137 sd=4.157
+[2026-12-15T14:50:06] mode=live source=espn finals_detected=0 new_game_lines=0 players=499+0 verify=FAIL
+[2026-12-15T14:50:06] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T14:58:04] restored accumulated totals for 499 players
+[2026-12-15T14:58:05] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T14:58:07] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T14:58:11] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T14:58:19] source offline: nba-cdn
+[2026-12-15T14:58:19] source online: espn
+[2026-12-15T14:58:38] skipped 2 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T14:58:38] roster expansion: 37 players without tracked games
+[2026-12-15T14:58:38] game log: 394 players with recent entries (0 lines stored)
+[2026-12-15T14:58:38] z sanity: mean=0.128 sd=4.011
+[2026-12-15T14:58:38] mode=update source=espn finals_detected=0 new_game_lines=0 players=499+37 verify=PASS
+[2026-12-15T14:58:39] published 536 players (499 ranked, 37 roster-only) -> data.json (snapshot data-20261215-1458.json)
+[2026-12-15T17:00:40] restored accumulated totals for 499 players
+[2026-12-15T17:00:40] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T17:01:07] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T17:01:11] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T17:01:20] source offline: nba-cdn
+[2026-12-15T17:01:20] source online: espn
+[2026-12-15T17:05:22] skipped 2 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T17:05:22] game log: 394 players with recent entries (0 lines stored)
+[2026-12-15T17:05:22] ALERT: player count anomaly: 536 -> 499 (target 525)
+[2026-12-15T17:05:22] z sanity: mean=0.137 sd=4.157
+[2026-12-15T17:05:22] mode=live source=espn finals_detected=0 new_game_lines=0 players=499+0 verify=FAIL
+[2026-12-15T17:05:22] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T18:18:58] restored accumulated totals for 499 players
+[2026-12-15T18:18:58] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T18:19:00] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T18:19:04] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T18:19:12] source offline: nba-cdn
+[2026-12-15T18:19:12] source online: espn
+[2026-12-15T18:19:17] skipped 2 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T18:19:17] game log: 394 players with recent entries (0 lines stored)
+[2026-12-15T18:19:17] ALERT: player count anomaly: 536 -> 499 (target 525)
+[2026-12-15T18:19:17] z sanity: mean=0.137 sd=4.157
+[2026-12-15T18:19:17] mode=live source=espn finals_detected=0 new_game_lines=0 players=499+0 verify=FAIL
+[2026-12-15T18:19:17] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
+[2026-12-15T18:29:18] restored accumulated totals for 499 players
+[2026-12-15T18:29:18] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 1/3 in 2s
+[2026-12-15T18:29:20] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 2/3 in 4s
+[2026-12-15T18:29:24] HTTP 403 on https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json — retry 3/3 in 8s
+[2026-12-15T18:29:32] source offline: nba-cdn
+[2026-12-15T18:29:33] source online: espn
+[2026-12-15T18:29:37] skipped 2 non-final games (postponed/canceled/live/scheduled) — recorded, not counted
+[2026-12-15T18:29:37] game log: 394 players with recent entries (0 lines stored)
+[2026-12-15T18:29:37] ALERT: player count anomaly: 536 -> 499 (target 525)
+[2026-12-15T18:29:37] z sanity: mean=0.137 sd=4.157
+[2026-12-15T18:29:37] mode=live source=espn finals_detected=0 new_game_lines=0 players=499+0 verify=FAIL
+[2026-12-15T18:29:37] verification FAILED — previous data.json stays live; processed games reverted so the next run re-merges them
