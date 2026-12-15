@@ -1064,6 +1064,7 @@ tbody tr.dim { opacity: .45; }
   font-weight: 700; font-size: .82rem; transition: all .15s; white-space: nowrap;
 }
 .sp-seg button:hover { color: var(--text); border-color: var(--orange-2); }
+.sp-seg button.active { background: var(--grad-hot); color: #171008; border-color: transparent; box-shadow: 0 4px 14px var(--orange-glow); }
 .sp-seg button.active {
   background: var(--grad-hot); color: #171008; border-color: transparent;
   box-shadow: 0 3px 12px var(--orange-glow);
