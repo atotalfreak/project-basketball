@@ -3,7 +3,8 @@
    ============================================================ */
 "use strict";
 
-const { players, teams, season, published } = window.PB_DATA;
+/* `let` so DataSync can hot-swap fresh datasets without a page reload */
+let { players, teams, season, published } = window.PB_DATA;
 
 /* ---------------- utilities ---------------- */
 const $ = (sel, el = document) => el.querySelector(sel);
@@ -398,7 +399,8 @@ function setupAutoRefresh() {
 /* ---- dataset auto-update (no manual reload needed) ----
    Prefers server push over SSE (served by scripts/serve_app.py);
    falls back to polling the tiny fingerprint file on any static host.
-   When the pipeline publishes new data, the page applies it automatically. */
+   When the pipeline publishes new data, the fresh dataset is hot-swapped
+   into the running page and the current view re-renders — no reload. */
 const DataSync = {
   booted: window.PB_DATA.generatedAt || "",
   fallbackTimer: null, sse: null, checking: false,
@@ -433,9 +435,28 @@ const DataSync = {
       ? (applied ? `Live push on · applied ${applied.slice(11, 16)}` : "Live push on")
       : (applied ? `Auto-check on · applied ${applied.slice(11, 16)}` : "Auto-check on");
   },
-  poll() {
-    if (this.fallbackTimer) return;
-    this.fallbackTimer = setInterval(() => { if (!document.hidden) this.check(); }, 60000);
+  /* swap a fresh dataset into the running page without reloading */
+  async apply(f) {
+    const r = await fetch("data/data.json?t=" + Date.now(), { cache: "no-store" });
+    if (!r.ok) throw new Error("data.json fetch failed");
+    const d = await r.json();
+    // only swap when the payload matches the fingerprint we reacted to —
+    // if the pipeline is mid-publish, bail and let the next tick retry
+    if (!d.generatedAt || d.generatedAt !== f.generatedAt) return;
+    if (!Array.isArray(d.players) || !Array.isArray(d.teams)) return;
+    window.PB_DATA = d;
+    players = d.players;
+    teams = d.teams;
+    season = d.season;
+    published = d.published;
+    this.booted = d.generatedAt;
+    store.set("applied", d.generatedAt);
+    this.renderStatus();
+    toast("Fresh data applied — page updated in place", "ok");
+    // re-render the current view so every number on screen is the new one
+    const y = window.scrollY;
+    navigate();
+    setTimeout(() => window.scrollTo(0, y), 60);   // keep the reader's place
   },
   async check() {
     if (this.checking) return;
@@ -445,12 +466,17 @@ const DataSync = {
       if (!r.ok) return;
       const f = await r.json();
       const applied = store.get("applied", null);
-      // apply each new fingerprint at most once, and only a strictly newer one —
-      // guarantees no reload loops even if data.js ever lags the marker
+      // apply each new fingerprint at most once, and only a strictly newer one
       if (f.generatedAt && f.generatedAt > this.booted && f.generatedAt !== applied) {
-        store.set("applied", f.generatedAt);
-        toast("Fresh data published — updating…", "ok");
-        setTimeout(() => location.reload(), 1200);
+        try {
+          await this.apply(f);          // in-place hot-swap
+        } catch {
+          // hot-swap unavailable (offline fetch, mid-publish mismatch) →
+          // fall back to the original behavior: reload once the toast shows
+          store.set("applied", f.generatedAt);
+          toast("Fresh data published — updating…", "ok");
+          setTimeout(() => location.reload(), 1200);
+        }
       }
     } catch { /* offline — next tick retries */ }
     finally { this.checking = false; }
