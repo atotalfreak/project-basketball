@@ -1,0 +1,16 @@
+<!doctype html><meta charset="utf-8"><title>seed</title><body>seeding…<script>
+</script>
+<script src="js/data.js?v=6"></script>
+<script>
+(function () {
+  const byId = {}; window.PB_DATA.players.forEach(p => byId[p.id] = p);
+  const order = ["wembavi01","jokicni01","doncilu01","curryst01","gilgesh01","antetgi01","edwaran01","leonaka01","davisan02","halibty01","townska01","tatumja01"];
+  const picked = order.slice(0, 6).map((id, i) => byId[id]).filter(Boolean);
+  const picks = picked.map((p, i) => ({
+    overall: i + 1, round: Math.floor(i / 10), teamIdx: [2, 9, 1, 6, 0, 5][i],
+    pid: p.id, p: Object.assign({}, p), byUser: false,
+  }));
+  localStorage.setItem("pb:draft", JSON.stringify({ myPos: 3, nTeams: 10, rounds: 10, format: "h2h", picks }));
+  location.replace("index.html?v=6#/draft");
+})();
+</script></body>
