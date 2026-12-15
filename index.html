@@ -6,7 +6,7 @@
   <title>Project Basketball — Draft HQ</title>
   <meta name="description" content="Draft help, meta data and progress tracking for your fantasy basketball league — updated with every patch." />
   <link rel="icon" type="image/png" href="assets/logo.png" />
-  <link rel="stylesheet" href="css/style.css?v=14" />
+  <link rel="stylesheet" href="css/style.css?v=15" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
@@ -17,76 +17,8 @@
   <!-- ================= HEADER ================= -->
   <header class="topbar" id="topbar">
     <button class="icon-btn settings-btn" id="settingsBtn" aria-label="Settings" title="Appearance & settings">
-      <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 1-1.82-.33 1 1 0 0 1-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 1-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1 1 0 0 1 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 1 1.51 1h.01a1.65 1.65 0 0 1 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83v.01a1.65 1.65 0 0 1 .33 1.82v.01a1.65 1.65 0 0 1-1.51 1z"/></svg>
     </button>
-    <div class="settings-layer" id="settingsLayer" hidden>
-      <div class="settings-backdrop" id="settingsBackdrop"></div>
-      <aside class="settings-panel" role="dialog" aria-modal="true" aria-label="Settings">
-        <div class="sp-head">
-          <span class="sp-title">Settings</span>
-          <button class="icon-btn" id="settingsClose" aria-label="Close settings">✕</button>
-        </div>
-        <div class="sp-body">
-          <div class="sp-row">
-            <div class="sp-sec">
-              <div class="sp-label" id="spThemeLabel">Theme</div>
-              <div class="sp-seg" data-set="theme" role="group" aria-labelledby="spThemeLabel">
-                <button data-v="light">Light</button><button data-v="dark">Dark</button><button data-v="auto">Auto</button>
-              </div>
-            </div>
-            <div class="sp-sec">
-              <div class="sp-label" id="spAccentLabel">Accent</div>
-              <div class="sp-swatches" data-set="accent" role="group" aria-labelledby="spAccentLabel">
-                <button data-v="gold" title="Hardwood Gold" style="--sw:#ff8a1f"></button>
-                <button data-v="bulls" title="Bulls Red" style="--sw:#ce1141"></button>
-                <button data-v="celtics" title="Celtics Green" style="--sw:#007a33"></button>
-                <button data-v="lakers" title="Lakers Purple" style="--sw:#552583"></button>
-                <button data-v="royal" title="Royal Blue" style="--sw:#1d6fe0"></button>
-              </div>
-            </div>
-          </div>
-          <div class="sp-row">
-            <div class="sp-sec">
-              <div class="sp-label" id="spDensityLabel">Grid density</div>
-              <div class="sp-seg" data-set="density" role="group" aria-labelledby="spDensityLabel">
-                <button data-v="compact">Compact</button><button data-v="spacious">Spacious</button>
-              </div>
-            </div>
-            <div class="sp-sec">
-              <div class="sp-label" id="spSizeLabel">Text size</div>
-              <div class="sp-seg" data-set="textsize" role="group" aria-labelledby="spSizeLabel">
-                <button data-v="normal">Normal</button><button data-v="large">Large</button>
-              </div>
-            </div>
-          </div>
-          <div class="sp-advanced">
-            <details>
-              <summary id="spAdvLabel">Advanced settings</summary>
-              <div class="sp-adv-grid">
-                <div class="sp-sec">
-                  <div class="sp-label" id="spFontLabel">Font style</div>
-                  <div class="sp-seg" data-set="font" role="group" aria-labelledby="spFontLabel">
-                    <button data-v="sans">Clean Sans</button><button data-v="serif">Editorial Serif</button>
-                  </div>
-                </div>
-                <div class="sp-sec">
-                  <div class="sp-label" id="spCardLabel">Card info</div>
-                  <div class="sp-seg" data-set="cardinfo" role="group" aria-labelledby="spCardLabel">
-                    <button data-v="minimal">Minimal</button><button data-v="detailed">Detailed</button>
-                  </div>
-                </div>
-                <label class="sp-toggle">
-                  <input type="checkbox" id="spShortcuts"> Keyboard shortcuts
-                  <small>← / → between legends · / focuses search · Esc closes</small>
-                </label>
-              </div>
-            </details>
-          </div>
-          <button class="sp-reset" id="settingsReset">Reset Defaults</button>
-        </div>
-      </aside>
-    </div>
-    </div>
     <a href="#/home" class="brand" data-nav="home">
       <img src="assets/logo.png" alt="Project Basketball logo" class="brand-logo" />
       <span class="brand-name">PROJECT<em>BASKETBALL</em></span>
@@ -101,9 +33,84 @@
       <a href="#/legends" class="nav-legend" data-nav="legends" title="The all-time LEGENDS hall — the 99 greatest primes ever">★ LEGENDS</a>
       <a href="#/glossary" class="nav-cta" data-nav="glossary" title="Glossary — every stat, metric and how rankings work">Glossary</a>
     </nav>
+    <button class="icon-btn nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false" title="Menu">
+      <svg class="ic-menu" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="ic-close" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
     <div class="user-zone" id="userZone"></div>
   </header>
   <div class="nav-backdrop" id="navBackdrop"></div>
+
+  <!-- ================= SETTINGS DRAWER (body level — must stay outside the
+       topbar: the topbar's backdrop-filter makes position:fixed resolve
+       against the topbar box, which clipped the drawer to a 58px strip) -->
+  <div class="settings-layer" id="settingsLayer" hidden>
+    <div class="settings-backdrop" id="settingsBackdrop"></div>
+    <aside class="settings-panel" role="dialog" aria-modal="true" aria-label="Settings">
+      <div class="sp-head">
+        <span class="sp-title">Settings</span>
+        <button class="icon-btn" id="settingsClose" aria-label="Close settings">✕</button>
+      </div>
+      <div class="sp-body">
+        <div class="sp-row">
+          <div class="sp-sec">
+            <div class="sp-label" id="spThemeLabel">Theme</div>
+            <div class="sp-seg" data-set="theme" role="group" aria-labelledby="spThemeLabel">
+              <button data-v="light">Light</button><button data-v="dark">Dark</button><button data-v="auto">Auto</button>
+            </div>
+          </div>
+          <div class="sp-sec">
+            <div class="sp-label" id="spAccentLabel">Accent</div>
+            <div class="sp-swatches" data-set="accent" role="group" aria-labelledby="spAccentLabel">
+              <button data-v="gold" title="Hardwood Gold" style="--sw:#ff8a1f"></button>
+              <button data-v="bulls" title="Bulls Red" style="--sw:#ce1141"></button>
+              <button data-v="celtics" title="Celtics Green" style="--sw:#007a33"></button>
+              <button data-v="lakers" title="Lakers Purple" style="--sw:#552583"></button>
+              <button data-v="royal" title="Royal Blue" style="--sw:#1d6fe0"></button>
+            </div>
+          </div>
+        </div>
+        <div class="sp-row">
+          <div class="sp-sec">
+            <div class="sp-label" id="spDensityLabel">Grid density</div>
+            <div class="sp-seg" data-set="density" role="group" aria-labelledby="spDensityLabel">
+              <button data-v="compact">Compact</button><button data-v="spacious">Spacious</button>
+            </div>
+          </div>
+          <div class="sp-sec">
+            <div class="sp-label" id="spSizeLabel">Text size</div>
+            <div class="sp-seg" data-set="textsize" role="group" aria-labelledby="spSizeLabel">
+              <button data-v="normal">Normal</button><button data-v="large">Large</button>
+            </div>
+          </div>
+        </div>
+        <div class="sp-advanced">
+          <details>
+            <summary id="spAdvLabel">Advanced settings</summary>
+            <div class="sp-adv-grid">
+              <div class="sp-sec">
+                <div class="sp-label" id="spFontLabel">Font style</div>
+                <div class="sp-seg" data-set="font" role="group" aria-labelledby="spFontLabel">
+                  <button data-v="sans">Clean Sans</button><button data-v="serif">Editorial Serif</button>
+                </div>
+              </div>
+              <div class="sp-sec">
+                <div class="sp-label" id="spCardLabel">Card info</div>
+                <div class="sp-seg" data-set="cardinfo" role="group" aria-labelledby="spCardLabel">
+                  <button data-v="minimal">Minimal</button><button data-v="detailed">Detailed</button>
+                </div>
+              </div>
+              <label class="sp-toggle">
+                <input type="checkbox" id="spShortcuts"> Keyboard shortcuts
+                <small>← / → between legends · / focuses search · Esc closes</small>
+              </label>
+            </div>
+          </details>
+        </div>
+        <button class="sp-reset" id="settingsReset">Reset Defaults</button>
+      </div>
+    </aside>
+  </div>
 
   <!-- ================= MAIN ================= -->
   <main id="main" tabindex="-1"></main>
@@ -123,14 +130,14 @@
     <img src="assets/logo.png" alt="" class="footer-logo" />
     <div>
       <p class="footer-title">PROJECT BASKETBALL</p>
-      <p class="footer-sub">Draft help, meta data &amp; progress tracking — updated with every patch.<br/>Published 12 Dec 2026 · Data: 2027 NBA season · full-roster player database · 10-team league format.</p>
+      <p class="footer-sub">Draft help, meta data &amp; progress tracking — updated with every patch.<br/>Season 2026–27 (live season-to-date data) · full-roster player database · 10-team league format.</p>
       <p class="footer-sub" style="margin-top:8px"><a href="#/legal" style="color:var(--text-faint)">Terms of Use · Attribution · Privacy · Content Protection</a><br/>Game information shown for personal, informational use · not affiliated with or endorsed by the NBA or any team. Predictions are statistical estimates, not betting advice. © 2026 Project Basketball.</p>
       <p class="footer-sub" style="margin-top:6px"><span id="syncStatus" title="How this page receives new data automatically">⟳ auto-updates on</span></p>
     </div>
   </footer>
 
-  <script src="js/data.js?v=14"></script>
-  <script src="js/legends.js?v=14"></script>
-  <script src="js/app.js?v=14"></script>
+  <script src="js/data.js?v=15"></script>
+  <script src="js/legends.js?v=15"></script>
+  <script src="js/app.js?v=15"></script>
 </body>
 </html>
