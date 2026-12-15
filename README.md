@@ -4,7 +4,7 @@ An AI-powered fantasy basketball draft companion. It recommends the best players
 
 ## What is Fantasy Basketball?
 
-A game where you pick out 12 players from the NBA, following a draft sequence, and compare their stats across the week.
+A game where you draft NBA players in a snake draft — 10 teams, 10 rounds — then compare their stats across the week. Your roster is PG, SG, SF, PF, C + 3 UTIL flex slots (8 starters) plus 2 bench spots.
 
 ## What is This Game?
 

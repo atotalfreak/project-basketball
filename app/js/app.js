@@ -18,6 +18,24 @@ const htFormat = (inches) => (inches ? `${Math.floor(inches / 12)}'${inches % 12
 const pctf = (v) => (v == null ? "—" : (v * 100).toFixed(1) + "%");
 const initials = (name) => name.split(/\s+/).map(w => w[0]).slice(0, 2).join("").toUpperCase();
 const debounce = (fn, ms = 180) => { let t; return (...a) => { clearTimeout(t); t = setTimeout(() => fn(...a), ms); }; };
+/* 1st, 2nd, 3rd, 4th… — correct English ordinals for any integer */
+const ordinal = (n) => {
+  n = Math.round(Number(n));
+  if (!isFinite(n)) return "—";
+  const s = ["th", "st", "nd", "rd"], v = n % 100;
+  return n + (s[(v - 20) % 10] || s[v] || s[0]);
+};
+/* the data's `season` field is the ending year ("2027") — display the
+   real-world NBA season "2026–27" so visitors know which season it is */
+const SEASON_LABEL = (s) => {
+  const y = parseInt(s, 10);
+  return y ? `${y - 1}–${String(y).slice(2)}` : String(s);
+};
+/* single source of truth for player counts, derived from the dataset:
+   tracked = everyone on an NBA roster in the data; ranked = qualified pool
+   with a PB Score rank (players without a logged game are unranked) */
+const RANKED = () => players.filter(p => p.rank != null);
+const TRACKED_COUNT = () => players.length;
 const injBadge = (p) => p.inj
   ? `<span class="inj-badge" title="Injured / limited availability — only ${p.g} game${p.g === 1 ? "" : "s"} this season. Small-sample stats.">I</span>`
   : "";
@@ -63,7 +81,7 @@ function renderUserZone() {
   const z = $("#userZone");
   if (!u) {
     z.innerHTML = `
-      <a class="btn btn-primary btn-sm" href="#/auth">Log In / Sign Up</a>`;
+      <a class="btn btn-primary btn-sm" href="#/auth"><span class="lbl-long">Log In / Sign Up</span><span class="lbl-short">Log In</span></a>`;
   } else {
     z.innerHTML = `
       <span class="pos-tag" title="${esc(u.email)}">${esc(u.name)}</span>
@@ -406,7 +424,9 @@ const DataSync = {
   fallbackTimer: null, sse: null, checking: false,
   init() {
     this.renderStatus();
-    if (!("EventSource" in window)) { this.mode = "poll"; this.renderStatus(); return this.poll(); }
+    /* ?nosse=1 → skip the push stream (testing on static hosts, probes) */
+    const noSSE = /[?&]nosse=1/.test(location.search);
+    if (!("EventSource" in window) || noSSE) { this.mode = "poll"; this.renderStatus(); return this.poll(); }
     try {
       this.sse = new EventSource("/events");
       this.sse.addEventListener("data", () => this.check());
@@ -509,6 +529,31 @@ function navigate() {
 }
 window.addEventListener("hashchange", navigate);
 
+/* ---------------- mobile nav menu ---------------- */
+const NavMenu = {
+  init() {
+    const t = $("#navToggle"), nav = $("#mainNav"), bd = $("#navBackdrop");
+    if (!t || !nav || !bd) return;
+    const close = () => {
+      nav.classList.remove("open");
+      bd.classList.remove("show");
+      t.classList.remove("open");
+      t.setAttribute("aria-expanded", "false");
+    };
+    t.addEventListener("click", () => {
+      const open = nav.classList.toggle("open");
+      bd.classList.toggle("show", open);
+      t.classList.toggle("open", open);
+      t.setAttribute("aria-expanded", String(open));
+    });
+    bd.addEventListener("click", close);
+    nav.addEventListener("click", (e) => { if (e.target.closest("a")) close(); });
+    window.addEventListener("hashchange", close);
+    window.addEventListener("resize", () => { if (window.innerWidth > 760) close(); });
+  },
+};
+NavMenu.init();
+
 /* ================================================================
    HOME
    ================================================================ */
@@ -519,9 +564,9 @@ function renderHome() {
   <div class="page">
     <section class="hero">
       <div>
-        <span class="hero-badge"><span class="dot"></span>Season ${season} data live</span>
+        <span class="hero-badge"><span class="dot"></span>Season ${SEASON_LABEL(season)} — live NBA data</span>
         <h1>Welcome to <span class="grad">Project Basketball</span></h1>
-        <p class="lead">Draft help, meta data and progress tracking for your fantasy league — powered by ${players.length} ranked players and updated with every patch. Search, compare, and let the AI flag what the raw stats won't tell you.</p>
+        <p class="lead">Draft help, meta data and progress tracking for your fantasy league — powered by ${RANKED().length} ranked players (${TRACKED_COUNT()} tracked) and updated with every patch. Search, compare, and let the AI flag what the raw stats won't tell you.</p>
         <div class="hero-actions">
           ${u ? `<a class="btn btn-primary btn-xl" href="#/draft">${ICONS.ball} Start Draft</a>
                  <a class="btn btn-ghost btn-xl" href="#/schedule">Upcoming Matchups</a>
@@ -534,8 +579,8 @@ function renderHome() {
     </section>
 
     <div class="stat-strip">
-      <div class="stat-chip"><div class="k">Players ranked</div><div class="v orange">${players.filter(p => p.rank).length}</div>
-        <div class="k" style="margin-top:4px;font-size:.66rem">${players.length} players tracked across all NBA rosters</div></div>
+      <div class="stat-chip"><div class="k">Players ranked</div><div class="v orange">${RANKED().length}</div>
+        <div class="k" style="margin-top:4px;font-size:.66rem">${TRACKED_COUNT()} players tracked across all NBA rosters</div></div>
       <div class="stat-chip"><div class="k">NBA teams</div><div class="v">${teams.length}</div></div>
       <div class="stat-chip"><div class="k">Stat categories</div><div class="v">9 CATS</div></div>
       <div class="stat-chip"><div class="k">Last updated</div><div class="v" style="font-size:1rem">${esc(published)}</div></div>
@@ -549,7 +594,7 @@ function renderHome() {
     </div>
 
     <section style="margin-top:26px">
-      <div class="page-head"><h2 class="page-title">Top of the <span class="accent">Board</span></h2><a class="btn btn-ghost btn-sm" href="#/players">See all ${players.filter(p => p.rank).length} →</a></div>
+      <div class="page-head"><h2 class="page-title">Top of the <span class="accent">Board</span></h2><a class="btn btn-ghost btn-sm" href="#/players">See all ${RANKED().length} →</a></div>
       <div class="table-scroll">
         <table>
           <thead><tr><th>#</th><th>Player</th><th>Pos</th><th>Team</th><th>PTS</th><th>REB</th><th>AST</th><th>Score</th></tr></thead>
@@ -596,7 +641,7 @@ function renderPlayers(_r, arg) {
   <div class="page">
     <div class="page-head">
       <div><h1 class="page-title">Player <span class="accent">Database</span></h1>
-      <p class="page-sub">Season ${season} per-game stats · PB Score ranking · search by name, nickname, team or position.</p></div>
+      <p class="page-sub">Season ${SEASON_LABEL(season)} per-game stats (live, season-to-date) · PB Score ranking · search by name, nickname, team or position.</p></div>
     </div>
     <div class="controls">
       <div class="search-wrap">${ICONS.search}<input class="input" id="pQ" placeholder="Search name, nickname, team or position…" value="${esc(PState.q)}" /></div>
@@ -1107,7 +1152,7 @@ function renderTeam() {
   <div class="page">
     <div class="page-head">
       <div><h1 class="page-title">My <span class="accent">Team</span></h1>
-      <p class="page-sub">${u ? `${esc(u.name)}'s` : "Your"} roster from the last draft · compared to the overall ${players.length}-player field.</p></div>
+      <p class="page-sub">${u ? `${esc(u.name)}'s` : "Your"} roster from the last draft · compared to the overall ${TRACKED_COUNT()}-player field.</p></div>
       <div style="display:flex;gap:10px"><a class="btn btn-ghost" href="#/draft">${ICONS.ball} New Draft</a></div>
     </div>
 
@@ -1233,8 +1278,8 @@ function buildAnalysis(p) {
   else if (draft?.overall) sentences.push(`Drafted <b>#${draft.overall} overall</b> in <b>${draft.year}</b>${draft.round === 2 ? " — a second-round steal, one of the great value picks of his class" : ""}.`);
   if (bio?.from) {
     const yearsIn = (new Date()).getFullYear() - bio.from;
-    if (yearsIn >= 10) sentences.push(`Now in his <b>${yearsIn}th NBA season</b> since debuting in <b>${bio.from}</b>, his evolution over the years reflects his dedication to the game and his ability to adapt to different roles and responsibilities — his playstyle is a blend of athleticism, versatility and strategic playmaking.`);
-    else if (yearsIn >= 4) sentences.push(`In his <b>${yearsIn}th NBA season</b> since debuting in <b>${bio.from}</b>, he keeps adding layers to his game each year.`);
+    if (yearsIn >= 10) sentences.push(`Now in his <b>${ordinal(yearsIn)} NBA season</b> since debuting in <b>${bio.from}</b>, his evolution over the years reflects his dedication to the game and his ability to adapt to different roles and responsibilities — his playstyle is a blend of athleticism, versatility and strategic playmaking.`);
+    else if (yearsIn >= 4) sentences.push(`In his <b>${ordinal(yearsIn)} NBA season</b> since debuting in <b>${bio.from}</b>, he keeps adding layers to his game each year.`);
   }
   const allstarN = p.career?.allStarYears?.length || 0;
   const hasMvp = (p.career?.awards || []).some(([k]) => /MVP/.test(k));
@@ -1243,7 +1288,7 @@ function buildAnalysis(p) {
   if (tot?.g >= 300) sentences.push(`Career to date: <b>${fmtInt(tot.pts)} points</b> across <b>${fmtInt(tot.g)} games</b> (${nf(tot.pts / tot.g)} PPG)${tot.ptsRank && tot.ptsRank <= 150 ? ` — that's <b>#${tot.ptsRank}</b> in NBA history` : ""}.`);
 
   const s = strengths[0];
-  sentences.push(`His game is built on <b>${strengths.map(x => x.label.toLowerCase()).join(" and ")}</b> — he grades ${s.z >= 1.5 ? "elite" : s.z >= 0.5 ? "well above" : "above"} the league at both, sitting in the <b>${pct(strengths[0].z)}th</b>${strengths[1] ? ` and ${pct(strengths[1].z)}th` : ""} percentile${z.tov > 0.5 ? ` while taking care of the ball (${nf(p.tov)} TOV)` : ""}.`);
+  sentences.push(`His game is built on <b>${strengths.map(x => x.label.toLowerCase()).join(" and ")}</b> — he grades ${s.z >= 1.5 ? "elite" : s.z >= 0.5 ? "well above" : "above"} the league at both, sitting in the <b>${ordinal(pct(strengths[0].z))}</b>${strengths[1] ? ` and ${ordinal(pct(strengths[1].z))}` : ""} percentile${z.tov > 0.5 ? ` while taking care of the ball (${nf(p.tov)} TOV)` : ""}.`);
 
   if (z.tpm > 0.5) sentences.push(`The shooting gravity is real: <b>${nf(p.tpm)} threes</b> a game stretches defenses and is a big part of why his fantasy floor is so safe.`);
   if (z.blk > 0.8 || z.stl > 0.8) sentences.push(`Defensively he piles up <b>${nf(p.stl)} STL</b> and <b>${nf(p.blk)} BLK</b> — those counting stocks are gold in Head-to-Head formats and a big reason he holds this rank.`);
@@ -1255,8 +1300,8 @@ function buildAnalysis(p) {
   // why this rank
   const reasons = [];
   reasons.push(`Ranked <b>#${p.rank} overall</b> by PB Score (<b>${nf(p.score)}</b> = the sum of his z-scores vs the league across PTS, REB, AST, STL, BLK, 3PM, TOV, FG% and FT%).`);
-  strengths.forEach(x => reasons.push(`<span class="up">▲</span> <b>${x.label}</b> is a top driver: z-score <b>${x.z > 0 ? "+" : ""}${nf(x.z, 2)}</b> (${pct(x.z)}th percentile).`));
-  reasons.push(`<span class="down">▼</span> Biggest drag: <b>${weak.label}</b>, z-score <b>${nf(weak.z, 2)}</b> (${pct(weak.z)}th percentile).`);
+  strengths.forEach(x => reasons.push(`<span class="up">▲</span> <b>${x.label}</b> is a top driver: z-score <b>${x.z > 0 ? "+" : ""}${nf(x.z, 2)}</b> (${ordinal(pct(x.z))} percentile).`));
+  reasons.push(`<span class="down">▼</span> Biggest drag: <b>${weak.label}</b>, z-score <b>${nf(weak.z, 2)}</b> (${ordinal(pct(weak.z))} percentile).`);
   if (p.posr != null) reasons.push(`He's the <b>#${p.posr} ${arch.pos}</b> on the board — positional context matters for when you can afford him.`);
   if ((p.bpm || 0) !== 0) reasons.push(`Advanced stats back it up: <b>${nf(p.per)} PER</b>, <b>${p.bpm > 0 ? "+" : ""}${nf(p.bpm)} BPM</b>.`);
   if (p.g != null && p.g < 12) reasons.push(`Caveat: small sample (${p.g} GP) — the rank may shift as the season fills in.`);
@@ -1495,7 +1540,7 @@ function specialtiesOf(p) {
   ].map(([k, label, stat, unit, why]) => ({ k, label, stat, unit, why, z: z[k] || 0 }))
     .sort((a, b) => b.z - a.z);
   const primary = defs[0];
-  const ev = primary.stat != null ? `<b>${catVal(p, primary.k)}</b> ${primary.unit || ""} — ${nf(Math.max(primary.z, 0), 2)} z (${Math.round(normCdf(primary.z) * 100)}th percentile)` : `<b>${catVal(p, primary.k)}</b>`;
+  const ev = primary.stat != null ? `<b>${catVal(p, primary.k)}</b> ${primary.unit || ""} — ${nf(Math.max(primary.z, 0), 2)} z (${ordinal(Math.round(normCdf(primary.z) * 100))} percentile)` : `<b>${catVal(p, primary.k)}</b>`;
   const sig = SIGNATURES[p.id];
   if (sig) {
     const fill = {
@@ -1695,7 +1740,7 @@ function renderPlayer(_route, id) {
         <div class="meta-row">
           <span class="pos-tag">${esc(p.pos)}</span>
           <span class="dotsep">·</span><span>${esc(p.teamName || p.team)}</span>
-          <span class="dotsep">·</span><span>Age ${p.age ?? "—"}</span>
+          <span class="dotsep">·</span><span>Age ${AGE_STR(p) ?? p.age ?? "—"}</span>
           <span class="dotsep">·</span><span>${p.g} GP</span>
           ${p.inj ? `<span class="inj-badge" style="width:auto;padding:2px 8px" title="Injured / limited availability this season">INJURED — ${p.g} GP</span>` : ""}
           ${p.allstar ? `<span class="as-badge">${ICONS.star}ALL-STAR</span>` : ""}
@@ -2055,7 +2100,7 @@ function renderGlossary() {
         <li><b>Sort by PB Score</b> to get the overall <b>Rank</b>; per-position sort gives <b>PosR</b> for scarcity-aware drafting.</li>
         <li><b>Score the intangibles</b> at draft time: positional scarcity, tier drop-off (replacement value), your roster's weakest category, upside (age/advanced metrics) and risk (injury flag, sample size) are layered on top by the live recommendation engine.</li>
       </ol>
-      <p style="color:var(--text-faint);font-size:.8rem;margin:10px 0 0">League format: 10 teams × 10 rounds (100 picks), PG/SG/SF/PF/C + 3 UTIL + 2 bench. Stats: season 2027 per-game data with advanced metrics, awards and draft history — rebuilt with every patch. High Score mode uses: PTS + REB×1.2 + AST×1.5 + STL×3 + BLK×3 + 3PM − TOV.</p>
+      <p style="color:var(--text-faint);font-size:.8rem;margin:10px 0 0">League format: 10 teams × 10 rounds (100 picks), PG/SG/SF/PF/C + 3 UTIL + 2 bench. Stats: season ${SEASON_LABEL(season)} per-game data (live, season-to-date) with advanced metrics, awards and draft history — rebuilt with every patch. High Score mode uses: PTS + REB×1.2 + AST×1.5 + STL×3 + BLK×3 + 3PM − TOV.</p>
     </div>
 
     ${groups.map(g => `
@@ -2208,9 +2253,10 @@ function predictGame(homeAbbr, awayAbbr) {
    so late-night tip-offs land in the correct LOCAL day after conversion. */
 async function fetchScheduleDay(dateStr, force) {
   if (!force && Sched.cache[dateStr]) return Sched.cache[dateStr];
-  const r = await fetch(`https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=${dateStr}`);
-  if (!r.ok) throw new Error(`Schedule service returned ${r.status}`);
-  const d = await r.json();
+  // leagueJsonT carries a hard timeout, so a slow/hung feed can never
+  // leave the matchups spinner spinning forever — it degrades to the
+  // error card with a Try again button instead.
+  const d = await leagueJsonT(`https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=${dateStr}`, 9000);
   const games = (d.events || []).map(ev => {
     const st = ev.status || {}, type = st.type || {};
     const comps = (ev.competitions && ev.competitions[0] ? ev.competitions[0].competitors : []) || [];
@@ -2238,12 +2284,10 @@ async function fetchScheduleDay(dateStr, force) {
 }
 
 async function fetchScheduleWindow(days) {
-  const out = [];
-  for (const d of days) {
-    out.push(...await fetchScheduleDay(d));
-    await new Promise(r => setTimeout(r, 120));
-  }
-  return out;
+  // fetch all days in parallel (each with its own timeout) — one round-trip
+  // of latency instead of 8 sequential ones, so Matchups paints fast
+  const results = await Promise.all(days.map(d => fetchScheduleDay(d)));
+  return results.flat();
 }
 
 function renderSchedule() {
@@ -3348,7 +3392,7 @@ function renderTeams() {
   <div class="page">
     <div class="page-head">
       <div><h1 class="page-title">League <span class="accent">Standings</span></h1>
-      <p class="page-sub">Season ${season} team records with offensive / defensive ratings — useful context for team-anchored picks.</p></div>
+      <p class="page-sub">Season ${SEASON_LABEL(season)} team records with offensive / defensive ratings — useful context for team-anchored picks.</p></div>
     </div>
     <div class="table-scroll" style="min-height:0">
       <table style="min-width:560px">
