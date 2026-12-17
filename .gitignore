@@ -9,3 +9,8 @@ app/data/live/tunnel.log
 app/data/pb.sqlite
 app/data/pb.sqlite-*
 scripts/cloudflared
+.neon
+.env
+.neon
+skills-lock.json
+.neon-skills/
