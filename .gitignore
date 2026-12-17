@@ -6,4 +6,6 @@ node_modules/
 dist/
 app/data/live/serve.log
 app/data/live/tunnel.log
+app/data/pb.sqlite
+app/data/pb.sqlite-*
 scripts/cloudflared

@@ -70,10 +70,50 @@ function toast(msg, kind = "ok") {
 }
 
 /* ---------------- auth ---------------- */
+/* Accounts live in the host's SQLite database (served by scripts/serve_app.py).
+   When the API isn't reachable (e.g. on static hosting) the app transparently
+   falls back to localStorage-only accounts. */
+const API = {
+  ok: null,   // null = not probed yet, true/false after probe
+  base: "api/",
+  async probe() {
+    try {
+      const r = await fetch(this.base + "ping", { cache: "no-store" });
+      this.ok = r.ok;
+    } catch { this.ok = false; }
+    return this.ok;
+  },
+  async req(path, opts = {}, token) {
+    const headers = { "Content-Type": "application/json" };
+    if (token) headers.Authorization = "Bearer " + token;
+    const r = await fetch(this.base + path, { ...opts, headers });
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(d.error || "Request failed (" + r.status + ")");
+    return d;
+  },
+};
+
 const Auth = {
   user() { return store.get("user", null); },
   save(u) { store.set("user", u); },
-  logout() { store.set("user", null); },
+  logout() {
+    const t = store.get("token", null);
+    if (t && API.ok) API.req("logout", { method: "POST" }, t).catch(() => { /* best effort */ });
+    store.set("token", null);
+    store.set("user", null);
+  },
+  /* restore the session from the server on boot (token in localStorage) */
+  async restore() {
+    const t = store.get("token", null);
+    if (!t || !API.ok) return;
+    try {
+      const d = await API.req("me", {}, t);
+      this.save({ email: d.user.email, name: d.user.name, provider: "email", api: true });
+      renderUserZone();
+    } catch {
+      store.set("token", null);   // expired/invalid session
+    }
+  },
 };
 
 function renderUserZone() {
@@ -90,12 +130,36 @@ function renderUserZone() {
   }
 }
 
-/* ---------------- draft state ---------------- */
+/* ---------------- draft state ----------------
+   Stored locally at all times; when the user has a cloud account and the
+   API is reachable, every change also syncs to the server database. */
 const DKEY = "draft";
 const Draft = {
-  reset() { store.set(DKEY, null); },
+  _syncTimer: null,
+  reset() { this.set(null); },
   get() { return store.get(DKEY, null); },
-  set(v) { store.set(DKEY, v); },
+  set(v) { store.set(DKEY, v); this._queue(); },
+  _queue() {
+    if (!store.get("token", null) || !API.ok) return;
+    clearTimeout(this._syncTimer);
+    this._syncTimer = setTimeout(() => this._push(), 1500);   // debounce bursts of picks
+  },
+  async _push() {
+    const t = store.get("token", null);
+    if (!t || !API.ok) return;
+    try { await API.req("draft", { method: "PUT", body: JSON.stringify({ draft: this.get() }) }, t); }
+    catch { /* network hiccup — the next draft change retries */ }
+  },
+  /* pull the cloud draft after sign-in; seed the cloud from local if empty */
+  async pull() {
+    const t = store.get("token", null);
+    if (!t || !API.ok) return;
+    try {
+      const d = await API.req("draft", {}, t);
+      if (d.draft) store.set(DKEY, d.draft);
+      else if (this.get()) this._push();
+    } catch { /* ignore */ }
+  },
 };
 
 const AI_NAMES = ["Coach Kev", "DraftBot Prime", "PickMaster Pat", "The GM", "Swish Sentinel", "Hoop Hawkeye", "Bracket Baron", "Zone Zapper", "Court Curator", "Baseline Baron", "Rim Reader", "Paint Patroller"];
@@ -2115,8 +2179,13 @@ function renderGlossary() {
    ACCOUNT CHOOSER — game-branded auth page (modeled on account choosers)
    ================================================================ */
 function renderAuthChooser() {
+  if (API.ok === null) {   // probe once, then re-render with the right mode
+    $("#main").innerHTML = `<div class="page skeleton-loading"><div><div class="ring"></div><div>Checking account service…</div></div></div>`;
+    return void API.probe().then(renderAuthChooser);
+  }
   const users = store.get("users", {});
   const cur = Auth.user();
+  const apiMode = API.ok === true;
 
   const acctCard = (name, email) => `
     <button class="picker-row" data-acct="${esc(email)}">
@@ -2130,9 +2199,22 @@ function renderAuthChooser() {
   <div class="page" style="max-width:560px;margin:0 auto">
     <div class="card card-pad" style="text-align:center;padding:34px 26px">
       <img src="assets/logo.png" alt="Project Basketball" style="width:72px;height:72px;object-fit:contain;filter:drop-shadow(0 8px 24px rgba(255,122,26,.35))" />
-      <h1 style="font-size:1.6rem;font-weight:900;margin:14px 0 4px">Choose an account</h1>
-      <p style="color:var(--text-dim);margin:0 0 24px;font-size:.92rem">to continue to <b style="color:var(--orange-2)">Project Basketball</b> — drafts, rankings and progress tracking</p>
+      <h1 style="font-size:1.6rem;font-weight:900;margin:14px 0 4px">${apiMode ? "Sign in to Project Basketball" : "Choose an account"}</h1>
+      <p style="color:var(--text-dim);margin:0 0 24px;font-size:.92rem">${apiMode
+        ? `Accounts are saved in the <b style="color:var(--orange-2)">Project Basketball database</b> — your draft and roster follow you on every device.`
+        : `to continue to <b style="color:var(--orange-2)">Project Basketball</b> — drafts, rankings and progress tracking`}</p>
 
+      ${apiMode ? `
+      <div style="text-align:left">
+        <div class="field"><label>Display name <span style="color:var(--text-faint);font-weight:600">(new accounts only)</span></label><input class="input" id="nf-name" placeholder="e.g. Coach Chase" /></div>
+        <div class="field"><label>Email</label><input class="input" id="nf-email" type="email" placeholder="you@email.com" autocomplete="email" /></div>
+        <div class="field"><label>Password</label><input class="input" id="nf-pass" type="password" placeholder="••••••••" autocomplete="current-password" /></div>
+        <div class="form-err" id="nfErr"></div>
+        <div style="display:flex;gap:10px;margin-top:4px">
+          <button class="btn btn-primary" id="nfLogin" style="flex:1">Sign In</button>
+          <button class="btn btn-ghost" id="nfSave" style="flex:1">Create Account</button>
+        </div>
+      </div>` : `
       <div style="text-align:left;border:1px solid var(--line-strong);border-radius:14px;overflow:hidden" id="acctList">
         ${cur ? acctCard(cur.name, cur.email) : ""}
         ${Object.entries(users).filter(([email]) => !cur || cur.email !== email).map(([email, u]) => acctCard(u.name || email.split("@")[0], email)).join("")}
@@ -2149,33 +2231,74 @@ function renderAuthChooser() {
         <div class="field"><label>Password</label><input class="input" id="nf-pass" type="password" placeholder="••••••••" autocomplete="current-password" /></div>
         <div class="form-err" id="nfErr"></div>
         <button class="btn btn-primary" id="nfSave" style="width:100%">Continue as this account</button>
-      </div>
+      </div>`}
 
-      <p style="color:var(--text-faint);font-size:.76rem;margin:20px 0 0">Accounts are stored on this device and used only by Project Basketball. <a href="#/home" style="color:var(--text-dim)">Continue without signing in →</a></p>
+      <p style="color:var(--text-faint);font-size:.76rem;margin:20px 0 0">${apiMode
+        ? `Passwords are stored salted &amp; hashed. Used only by Project Basketball.`
+        : `Accounts are stored on this device and used only by Project Basketball.`} <a href="#/home" style="color:var(--text-dim)">Continue without signing in →</a></p>
     </div>
   </div>`;
 
-  $$("[data-acct]").forEach(b => b.onclick = () => {
-    const email = b.dataset.acct;
-    const u = Object.entries(users).find(([e]) => e === email);
-    Auth.save({ email, name: (u && u[1].name) || email.split("@")[0], provider: u && u[1].provider ? u[1].provider : "email" });
-    toast(`Signed in as ${Auth.user().name}`);
+  if (!apiMode) {
+    $$("[data-acct]").forEach(b => b.onclick = () => {
+      const email = b.dataset.acct;
+      const u = Object.entries(users).find(([e]) => e === email);
+      Auth.save({ email, name: (u && u[1].name) || email.split("@")[0], provider: u && u[1].provider ? u[1].provider : "email" });
+      toast(`Signed in as ${Auth.user().name}`);
+      renderUserZone();
+      location.hash = "#/home";
+    });
+    $("#newAcct").onclick = () => { $("#newForm").hidden = !$("#newForm").hidden; $("#nf-name").focus(); };
+    $("#nfSave").onclick = () => {
+      const email = $("#nf-email").value.trim().toLowerCase();
+      const pass = $("#nf-pass").value;
+      const name = $("#nf-name").value.trim() || email.split("@")[0];
+      if (!email.includes("@") || pass.length < 4) { $("#nfErr").textContent = "Valid email and a 4+ character password, please."; return; }
+      const users2 = store.get("users", {});
+      users2[email] = { name, provider: "email" };
+      store.set("users", users2);
+      Auth.save({ email, name, provider: "email" });
+      toast(`Welcome, ${name}!`);
+      renderUserZone();
+      location.hash = "#/home";
+    };
+    return;
+  }
+
+  /* ---- API mode: real sign in / sign up against the server database ---- */
+  const finish = async (d) => {
+    store.set("token", d.token);
+    Auth.save({ email: d.user.email, name: d.user.name, provider: "email", api: true });
+    await Draft.pull();
+    toast(`Welcome, ${d.user.name}!`);
     renderUserZone();
     location.hash = "#/home";
-  });
-  $("#newAcct").onclick = () => { $("#newForm").hidden = !$("#newForm").hidden; $("#nf-name").focus(); };
-  $("#nfSave").onclick = () => {
+  };
+  const creds = () => {
     const email = $("#nf-email").value.trim().toLowerCase();
     const pass = $("#nf-pass").value;
     const name = $("#nf-name").value.trim() || email.split("@")[0];
+    return { email, pass, name };
+  };
+  $("#nfLogin").onclick = async () => {
+    $("#nfErr").textContent = "";
+    const { email, pass } = creds();
     if (!email.includes("@") || pass.length < 4) { $("#nfErr").textContent = "Valid email and a 4+ character password, please."; return; }
-    const users2 = store.get("users", {});
-    users2[email] = { name, provider: "email" };
-    store.set("users", users2);
-    Auth.save({ email, name, provider: "email" });
-    toast(`Welcome, ${name}!`);
-    renderUserZone();
-    location.hash = "#/home";
+    $("#nfLogin").disabled = true;
+    try {
+      await finish(await API.req("login", { method: "POST", body: JSON.stringify({ email, password: pass }) }));
+    } catch (e) { $("#nfErr").textContent = e.message; }
+    $("#nfLogin").disabled = false;
+  };
+  $("#nfSave").onclick = async () => {
+    $("#nfErr").textContent = "";
+    const { email, pass, name } = creds();
+    if (!email.includes("@") || pass.length < 4) { $("#nfErr").textContent = "Valid email and a 4+ character password, please."; return; }
+    $("#nfSave").disabled = true;
+    try {
+      await finish(await API.req("signup", { method: "POST", body: JSON.stringify({ email, name, password: pass }) }));
+    } catch (e) { $("#nfErr").textContent = e.message; }
+    $("#nfSave").disabled = false;
   };
 }
 
@@ -3494,6 +3617,7 @@ document.addEventListener("keydown", (e) => {
 });
 
 setupAutoRefresh();
+API.probe().then(ok => { if (ok) Auth.restore(); });   // cloud session, if any
 DataSync.init();
 renderUserZone();
 navigate();
