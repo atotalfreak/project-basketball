@@ -851,12 +851,27 @@ def run(mode, dry=False, backfill=None):
             match[key] = match.get(key, 0) + (line.get(k, 0) or 0)
     # log entries already stored inside the unified processing loop above
     pool = rescore(base)
-    # roster-only players: on an NBA roster, no tracked games yet
+    # roster-only players: on an NBA roster, no tracked games yet.
+    # Seed from the previous published dataset first so a roster-source
+    # outage can never shrink the roster tail (which trips the count gate
+    # and freezes publication — seen Dec 16-17, 2026).
     unranked = []
+    ranked_norm = {norm_name(p["name"]) for p in pool}
+    try:
+        for q in json.load(open(os.path.join(APP_DATA, "data.json")))["players"]:
+            if q.get("g") == 0 and norm_name(q["name"]) not in ranked_norm:
+                u = dict(q)
+                u["g"], u["pts"], u["trb"], u["ast"] = 0, 0, 0, 0
+                u["stl"], u["blk"], u["tov"], u["tpm"] = 0, 0, 0, 0
+                u["fga"], u["fgm"], u["fta"], u["ftm"] = 0, 0, 0, 0
+                u["z"], u["score"] = {}, 0
+                unranked.append(u)
+    except Exception:
+        pass
     if rosters:
-        ranked_norm = {norm_name(p["name"]) for p in pool}
+        seen = {norm_name(u["name"]) for u in unranked}
         for nm, a in rosters.items():
-            if nm not in ranked_norm and a.get("matched") is not True:
+            if nm not in ranked_norm and nm not in seen and a.get("matched") is not True:
                 unranked.append({"id": a["id"], "name": a["name"], "team": a["team"],
                                  "pos": a["pos"], "age": a.get("age"), "g": 0, "pts": 0, "trb": 0,
                                  "ast": 0, "stl": 0, "blk": 0, "tov": 0, "tpm": 0, "fga": 0, "fgm": 0,
